@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3033-modify-the-matrix](https://github.com/sanjana012s/Leetcode-solution/tree/master/3033-modify-the-matrix) |
 | [3074-apple-redistribution-into-boxes](https://github.com/sanjana012s/Leetcode-solution/tree/master/3074-apple-redistribution-into-boxes) |
 | [3194-minimum-average-of-smallest-and-largest-elements](https://github.com/sanjana012s/Leetcode-solution/tree/master/3194-minimum-average-of-smallest-and-largest-elements) |
+| [3200-maximum-height-of-a-triangle](https://github.com/sanjana012s/Leetcode-solution/tree/master/3200-maximum-height-of-a-triangle) |
 | [3843-first-element-with-unique-frequency](https://github.com/sanjana012s/Leetcode-solution/tree/master/3843-first-element-with-unique-frequency) |
 ## Hash Table
 |  |
@@ -110,4 +111,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2679-sum-in-a-matrix](https://github.com/sanjana012s/Leetcode-solution/tree/master/2679-sum-in-a-matrix) |
+## Enumeration
+|  |
+| ------- |
+| [3200-maximum-height-of-a-triangle](https://github.com/sanjana012s/Leetcode-solution/tree/master/3200-maximum-height-of-a-triangle) |
 <!---LeetCode Topics End-->
