@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0120-triangle](https://github.com/sanjana012s/Leetcode-solution/tree/master/0120-triangle) |
 | [0324-wiggle-sort-ii](https://github.com/sanjana012s/Leetcode-solution/tree/master/0324-wiggle-sort-ii) |
+| [1094-car-pooling](https://github.com/sanjana012s/Leetcode-solution/tree/master/1094-car-pooling) |
 | [1465-maximum-area-of-a-piece-of-cake-after-horizontal-and-vertical-cuts](https://github.com/sanjana012s/Leetcode-solution/tree/master/1465-maximum-area-of-a-piece-of-cake-after-horizontal-and-vertical-cuts) |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/sanjana012s/Leetcode-solution/tree/master/1877-minimize-maximum-pair-sum-in-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/sanjana012s/Leetcode-solution/tree/master/2104-sum-of-subarray-ranges) |
@@ -55,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [1094-car-pooling](https://github.com/sanjana012s/Leetcode-solution/tree/master/1094-car-pooling) |
 | [2352-equal-row-and-column-pairs](https://github.com/sanjana012s/Leetcode-solution/tree/master/2352-equal-row-and-column-pairs) |
 | [2679-sum-in-a-matrix](https://github.com/sanjana012s/Leetcode-solution/tree/master/2679-sum-in-a-matrix) |
 ## String
@@ -71,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0324-wiggle-sort-ii](https://github.com/sanjana012s/Leetcode-solution/tree/master/0324-wiggle-sort-ii) |
+| [1094-car-pooling](https://github.com/sanjana012s/Leetcode-solution/tree/master/1094-car-pooling) |
 | [1433-check-if-a-string-can-break-another-string](https://github.com/sanjana012s/Leetcode-solution/tree/master/1433-check-if-a-string-can-break-another-string) |
 | [1465-maximum-area-of-a-piece-of-cake-after-horizontal-and-vertical-cuts](https://github.com/sanjana012s/Leetcode-solution/tree/master/1465-maximum-area-of-a-piece-of-cake-after-horizontal-and-vertical-cuts) |
 | [1657-determine-if-two-strings-are-close](https://github.com/sanjana012s/Leetcode-solution/tree/master/1657-determine-if-two-strings-are-close) |
@@ -115,6 +118,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [1094-car-pooling](https://github.com/sanjana012s/Leetcode-solution/tree/master/1094-car-pooling) |
 | [2679-sum-in-a-matrix](https://github.com/sanjana012s/Leetcode-solution/tree/master/2679-sum-in-a-matrix) |
 ## Enumeration
 |  |
@@ -132,4 +136,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/sanjana012s/Leetcode-solution/tree/master/2104-sum-of-subarray-ranges) |
+## Prefix Sum
+|  |
+| ------- |
+| [1094-car-pooling](https://github.com/sanjana012s/Leetcode-solution/tree/master/1094-car-pooling) |
 <!---LeetCode Topics End-->
