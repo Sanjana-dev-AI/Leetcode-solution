@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2206-divide-array-into-equal-pairs](https://github.com/sanjana012s/Leetcode-solution/tree/master/2206-divide-array-into-equal-pairs) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/sanjana012s/Leetcode-solution/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2239-find-closest-number-to-zero](https://github.com/sanjana012s/Leetcode-solution/tree/master/2239-find-closest-number-to-zero) |
+| [2248-intersection-of-multiple-arrays](https://github.com/sanjana012s/Leetcode-solution/tree/master/2248-intersection-of-multiple-arrays) |
 | [2279-maximum-bags-with-full-capacity-of-rocks](https://github.com/sanjana012s/Leetcode-solution/tree/master/2279-maximum-bags-with-full-capacity-of-rocks) |
 | [2352-equal-row-and-column-pairs](https://github.com/sanjana012s/Leetcode-solution/tree/master/2352-equal-row-and-column-pairs) |
 | [2679-sum-in-a-matrix](https://github.com/sanjana012s/Leetcode-solution/tree/master/2679-sum-in-a-matrix) |
@@ -54,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2154-keep-multiplying-found-values-by-two](https://github.com/sanjana012s/Leetcode-solution/tree/master/2154-keep-multiplying-found-values-by-two) |
 | [2206-divide-array-into-equal-pairs](https://github.com/sanjana012s/Leetcode-solution/tree/master/2206-divide-array-into-equal-pairs) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/sanjana012s/Leetcode-solution/tree/master/2215-find-the-difference-of-two-arrays) |
+| [2248-intersection-of-multiple-arrays](https://github.com/sanjana012s/Leetcode-solution/tree/master/2248-intersection-of-multiple-arrays) |
 | [2352-equal-row-and-column-pairs](https://github.com/sanjana012s/Leetcode-solution/tree/master/2352-equal-row-and-column-pairs) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/sanjana012s/Leetcode-solution/tree/master/3005-count-elements-with-maximum-frequency) |
 | [3843-first-element-with-unique-frequency](https://github.com/sanjana012s/Leetcode-solution/tree/master/3843-first-element-with-unique-frequency) |
@@ -94,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/sanjana012s/Leetcode-solution/tree/master/1877-minimize-maximum-pair-sum-in-array) |
 | [2154-keep-multiplying-found-values-by-two](https://github.com/sanjana012s/Leetcode-solution/tree/master/2154-keep-multiplying-found-values-by-two) |
 | [2160-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/sanjana012s/Leetcode-solution/tree/master/2160-minimum-sum-of-four-digit-number-after-splitting-digits) |
+| [2248-intersection-of-multiple-arrays](https://github.com/sanjana012s/Leetcode-solution/tree/master/2248-intersection-of-multiple-arrays) |
 | [2279-maximum-bags-with-full-capacity-of-rocks](https://github.com/sanjana012s/Leetcode-solution/tree/master/2279-maximum-bags-with-full-capacity-of-rocks) |
 | [2679-sum-in-a-matrix](https://github.com/sanjana012s/Leetcode-solution/tree/master/2679-sum-in-a-matrix) |
 | [3010-divide-an-array-into-subarrays-with-minimum-cost-i](https://github.com/sanjana012s/Leetcode-solution/tree/master/3010-divide-an-array-into-subarrays-with-minimum-cost-i) |
@@ -104,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1657-determine-if-two-strings-are-close](https://github.com/sanjana012s/Leetcode-solution/tree/master/1657-determine-if-two-strings-are-close) |
 | [2206-divide-array-into-equal-pairs](https://github.com/sanjana012s/Leetcode-solution/tree/master/2206-divide-array-into-equal-pairs) |
+| [2248-intersection-of-multiple-arrays](https://github.com/sanjana012s/Leetcode-solution/tree/master/2248-intersection-of-multiple-arrays) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/sanjana012s/Leetcode-solution/tree/master/3005-count-elements-with-maximum-frequency) |
 | [3843-first-element-with-unique-frequency](https://github.com/sanjana012s/Leetcode-solution/tree/master/3843-first-element-with-unique-frequency) |
 ## Greedy
