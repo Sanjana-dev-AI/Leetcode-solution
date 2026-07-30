@@ -179,4 +179,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2206-divide-array-into-equal-pairs](https://github.com/sanjana012s/Leetcode-solution/tree/master/2206-divide-array-into-equal-pairs) |
+## Tree
+|  |
+| ------- |
+| [3249-count-the-number-of-good-nodes](https://github.com/sanjana012s/Leetcode-solution/tree/master/3249-count-the-number-of-good-nodes) |
+## Depth-First Search
+|  |
+| ------- |
+| [3249-count-the-number-of-good-nodes](https://github.com/sanjana012s/Leetcode-solution/tree/master/3249-count-the-number-of-good-nodes) |
 <!---LeetCode Topics End-->
