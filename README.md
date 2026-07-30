@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2125-number-of-laser-beams-in-a-bank](https://github.com/sanjana012s/Leetcode-solution/tree/master/2125-number-of-laser-beams-in-a-bank) |
 | [2154-keep-multiplying-found-values-by-two](https://github.com/sanjana012s/Leetcode-solution/tree/master/2154-keep-multiplying-found-values-by-two) |
 | [2176-count-equal-and-divisible-pairs-in-an-array](https://github.com/sanjana012s/Leetcode-solution/tree/master/2176-count-equal-and-divisible-pairs-in-an-array) |
+| [2206-divide-array-into-equal-pairs](https://github.com/sanjana012s/Leetcode-solution/tree/master/2206-divide-array-into-equal-pairs) |
 | [2279-maximum-bags-with-full-capacity-of-rocks](https://github.com/sanjana012s/Leetcode-solution/tree/master/2279-maximum-bags-with-full-capacity-of-rocks) |
 | [2352-equal-row-and-column-pairs](https://github.com/sanjana012s/Leetcode-solution/tree/master/2352-equal-row-and-column-pairs) |
 | [2679-sum-in-a-matrix](https://github.com/sanjana012s/Leetcode-solution/tree/master/2679-sum-in-a-matrix) |
@@ -49,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1657-determine-if-two-strings-are-close](https://github.com/sanjana012s/Leetcode-solution/tree/master/1657-determine-if-two-strings-are-close) |
 | [2154-keep-multiplying-found-values-by-two](https://github.com/sanjana012s/Leetcode-solution/tree/master/2154-keep-multiplying-found-values-by-two) |
+| [2206-divide-array-into-equal-pairs](https://github.com/sanjana012s/Leetcode-solution/tree/master/2206-divide-array-into-equal-pairs) |
 | [2352-equal-row-and-column-pairs](https://github.com/sanjana012s/Leetcode-solution/tree/master/2352-equal-row-and-column-pairs) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/sanjana012s/Leetcode-solution/tree/master/3005-count-elements-with-maximum-frequency) |
 | [3843-first-element-with-unique-frequency](https://github.com/sanjana012s/Leetcode-solution/tree/master/3843-first-element-with-unique-frequency) |
@@ -98,6 +100,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1657-determine-if-two-strings-are-close](https://github.com/sanjana012s/Leetcode-solution/tree/master/1657-determine-if-two-strings-are-close) |
+| [2206-divide-array-into-equal-pairs](https://github.com/sanjana012s/Leetcode-solution/tree/master/2206-divide-array-into-equal-pairs) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/sanjana012s/Leetcode-solution/tree/master/3005-count-elements-with-maximum-frequency) |
 | [3843-first-element-with-unique-frequency](https://github.com/sanjana012s/Leetcode-solution/tree/master/3843-first-element-with-unique-frequency) |
 ## Greedy
@@ -155,4 +158,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1094-car-pooling](https://github.com/sanjana012s/Leetcode-solution/tree/master/1094-car-pooling) |
+## Bit Manipulation
+|  |
+| ------- |
+| [2206-divide-array-into-equal-pairs](https://github.com/sanjana012s/Leetcode-solution/tree/master/2206-divide-array-into-equal-pairs) |
 <!---LeetCode Topics End-->
