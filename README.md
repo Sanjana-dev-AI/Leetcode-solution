@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0633-sum-of-square-numbers](https://github.com/sanjana012s/Leetcode-solution/tree/master/0633-sum-of-square-numbers) |
 | [2125-number-of-laser-beams-in-a-bank](https://github.com/sanjana012s/Leetcode-solution/tree/master/2125-number-of-laser-beams-in-a-bank) |
 | [2160-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/sanjana012s/Leetcode-solution/tree/master/2160-minimum-sum-of-four-digit-number-after-splitting-digits) |
+| [3232-find-if-digit-game-can-be-won](https://github.com/sanjana012s/Leetcode-solution/tree/master/3232-find-if-digit-game-can-be-won) |
 | [3461-check-if-digits-are-equal-in-string-after-operations-i](https://github.com/sanjana012s/Leetcode-solution/tree/master/3461-check-if-digits-are-equal-in-string-after-operations-i) |
 ## Two Pointers
 |  |
@@ -52,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3113-find-the-number-of-subarrays-where-boundary-elements-are-maximum](https://github.com/sanjana012s/Leetcode-solution/tree/master/3113-find-the-number-of-subarrays-where-boundary-elements-are-maximum) |
 | [3194-minimum-average-of-smallest-and-largest-elements](https://github.com/sanjana012s/Leetcode-solution/tree/master/3194-minimum-average-of-smallest-and-largest-elements) |
 | [3200-maximum-height-of-a-triangle](https://github.com/sanjana012s/Leetcode-solution/tree/master/3200-maximum-height-of-a-triangle) |
+| [3232-find-if-digit-game-can-be-won](https://github.com/sanjana012s/Leetcode-solution/tree/master/3232-find-if-digit-game-can-be-won) |
 | [3446-sort-matrix-by-diagonals](https://github.com/sanjana012s/Leetcode-solution/tree/master/3446-sort-matrix-by-diagonals) |
 | [3467-transform-array-by-parity](https://github.com/sanjana012s/Leetcode-solution/tree/master/3467-transform-array-by-parity) |
 | [3843-first-element-with-unique-frequency](https://github.com/sanjana012s/Leetcode-solution/tree/master/3843-first-element-with-unique-frequency) |
