@@ -183,8 +183,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3249-count-the-number-of-good-nodes](https://github.com/sanjana012s/Leetcode-solution/tree/master/3249-count-the-number-of-good-nodes) |
+| [3373-maximize-the-number-of-target-nodes-after-connecting-trees-ii](https://github.com/sanjana012s/Leetcode-solution/tree/master/3373-maximize-the-number-of-target-nodes-after-connecting-trees-ii) |
 ## Depth-First Search
 |  |
 | ------- |
 | [3249-count-the-number-of-good-nodes](https://github.com/sanjana012s/Leetcode-solution/tree/master/3249-count-the-number-of-good-nodes) |
+| [3373-maximize-the-number-of-target-nodes-after-connecting-trees-ii](https://github.com/sanjana012s/Leetcode-solution/tree/master/3373-maximize-the-number-of-target-nodes-after-connecting-trees-ii) |
+## Breadth-First Search
+|  |
+| ------- |
+| [3373-maximize-the-number-of-target-nodes-after-connecting-trees-ii](https://github.com/sanjana012s/Leetcode-solution/tree/master/3373-maximize-the-number-of-target-nodes-after-connecting-trees-ii) |
 <!---LeetCode Topics End-->
