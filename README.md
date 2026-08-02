@@ -108,6 +108,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1963-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/sanjana012s/Leetcode-solution/tree/master/1963-minimum-number-of-swaps-to-make-the-string-balanced) |
 | [2125-number-of-laser-beams-in-a-bank](https://github.com/sanjana012s/Leetcode-solution/tree/master/2125-number-of-laser-beams-in-a-bank) |
 | [2211-count-collisions-on-a-road](https://github.com/sanjana012s/Leetcode-solution/tree/master/2211-count-collisions-on-a-road) |
+| [3019-number-of-changing-keys](https://github.com/sanjana012s/Leetcode-solution/tree/master/3019-number-of-changing-keys) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/sanjana012s/Leetcode-solution/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3110-score-of-a-string](https://github.com/sanjana012s/Leetcode-solution/tree/master/3110-score-of-a-string) |
 | [3210-find-the-encrypted-string](https://github.com/sanjana012s/Leetcode-solution/tree/master/3210-find-the-encrypted-string) |
