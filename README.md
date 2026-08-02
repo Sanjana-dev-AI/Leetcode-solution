@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0080-remove-duplicates-from-sorted-array-ii](https://github.com/sanjana012s/Leetcode-solution/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0086-partition-list](https://github.com/sanjana012s/Leetcode-solution/tree/master/0086-partition-list) |
 | [0633-sum-of-square-numbers](https://github.com/sanjana012s/Leetcode-solution/tree/master/0633-sum-of-square-numbers) |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/sanjana012s/Leetcode-solution/tree/master/1877-minimize-maximum-pair-sum-in-array) |
@@ -32,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0041-first-missing-positive](https://github.com/sanjana012s/Leetcode-solution/tree/master/0041-first-missing-positive) |
 | [0048-rotate-image](https://github.com/sanjana012s/Leetcode-solution/tree/master/0048-rotate-image) |
 | [0056-merge-intervals](https://github.com/sanjana012s/Leetcode-solution/tree/master/0056-merge-intervals) |
+| [0080-remove-duplicates-from-sorted-array-ii](https://github.com/sanjana012s/Leetcode-solution/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0120-triangle](https://github.com/sanjana012s/Leetcode-solution/tree/master/0120-triangle) |
 | [0324-wiggle-sort-ii](https://github.com/sanjana012s/Leetcode-solution/tree/master/0324-wiggle-sort-ii) |
 | [1094-car-pooling](https://github.com/sanjana012s/Leetcode-solution/tree/master/1094-car-pooling) |
