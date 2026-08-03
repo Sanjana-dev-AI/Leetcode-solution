@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0090-subsets-ii](https://github.com/sanjana012s/Leetcode-solution/tree/master/0090-subsets-ii) |
 | [0120-triangle](https://github.com/sanjana012s/Leetcode-solution/tree/master/0120-triangle) |
 | [0324-wiggle-sort-ii](https://github.com/sanjana012s/Leetcode-solution/tree/master/0324-wiggle-sort-ii) |
+| [0525-contiguous-array](https://github.com/sanjana012s/Leetcode-solution/tree/master/0525-contiguous-array) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/sanjana012s/Leetcode-solution/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1094-car-pooling](https://github.com/sanjana012s/Leetcode-solution/tree/master/1094-car-pooling) |
 | [1465-maximum-area-of-a-piece-of-cake-after-horizontal-and-vertical-cuts](https://github.com/sanjana012s/Leetcode-solution/tree/master/1465-maximum-area-of-a-piece-of-cake-after-horizontal-and-vertical-cuts) |
@@ -78,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0041-first-missing-positive](https://github.com/sanjana012s/Leetcode-solution/tree/master/0041-first-missing-positive) |
+| [0525-contiguous-array](https://github.com/sanjana012s/Leetcode-solution/tree/master/0525-contiguous-array) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/sanjana012s/Leetcode-solution/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1657-determine-if-two-strings-are-close](https://github.com/sanjana012s/Leetcode-solution/tree/master/1657-determine-if-two-strings-are-close) |
 | [2007-find-original-array-from-doubled-array](https://github.com/sanjana012s/Leetcode-solution/tree/master/2007-find-original-array-from-doubled-array) |
@@ -221,6 +223,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Prefix Sum
 |  |
 | ------- |
+| [0525-contiguous-array](https://github.com/sanjana012s/Leetcode-solution/tree/master/0525-contiguous-array) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/sanjana012s/Leetcode-solution/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1094-car-pooling](https://github.com/sanjana012s/Leetcode-solution/tree/master/1094-car-pooling) |
 | [3028-ant-on-the-boundary](https://github.com/sanjana012s/Leetcode-solution/tree/master/3028-ant-on-the-boundary) |
