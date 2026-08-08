@@ -85,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0041-first-missing-positive](https://github.com/sanjana012s/Leetcode-solution/tree/master/0041-first-missing-positive) |
+| [0133-clone-graph](https://github.com/sanjana012s/Leetcode-solution/tree/master/0133-clone-graph) |
 | [0347-top-k-frequent-elements](https://github.com/sanjana012s/Leetcode-solution/tree/master/0347-top-k-frequent-elements) |
 | [0525-contiguous-array](https://github.com/sanjana012s/Leetcode-solution/tree/master/0525-contiguous-array) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/sanjana012s/Leetcode-solution/tree/master/0974-subarray-sums-divisible-by-k) |
@@ -262,11 +263,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0133-clone-graph](https://github.com/sanjana012s/Leetcode-solution/tree/master/0133-clone-graph) |
 | [3249-count-the-number-of-good-nodes](https://github.com/sanjana012s/Leetcode-solution/tree/master/3249-count-the-number-of-good-nodes) |
 | [3373-maximize-the-number-of-target-nodes-after-connecting-trees-ii](https://github.com/sanjana012s/Leetcode-solution/tree/master/3373-maximize-the-number-of-target-nodes-after-connecting-trees-ii) |
 ## Breadth-First Search
 |  |
 | ------- |
+| [0133-clone-graph](https://github.com/sanjana012s/Leetcode-solution/tree/master/0133-clone-graph) |
 | [0301-remove-invalid-parentheses](https://github.com/sanjana012s/Leetcode-solution/tree/master/0301-remove-invalid-parentheses) |
 | [3373-maximize-the-number-of-target-nodes-after-connecting-trees-ii](https://github.com/sanjana012s/Leetcode-solution/tree/master/3373-maximize-the-number-of-target-nodes-after-connecting-trees-ii) |
 ## Combinatorics
@@ -310,4 +313,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0486-predict-the-winner](https://github.com/sanjana012s/Leetcode-solution/tree/master/0486-predict-the-winner) |
+## Graph Theory
+|  |
+| ------- |
+| [0133-clone-graph](https://github.com/sanjana012s/Leetcode-solution/tree/master/0133-clone-graph) |
 <!---LeetCode Topics End-->
