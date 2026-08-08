@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/sanjana012s/Leetcode-solution/tree/master/0048-rotate-image) |
+| [0486-predict-the-winner](https://github.com/sanjana012s/Leetcode-solution/tree/master/0486-predict-the-winner) |
 | [0633-sum-of-square-numbers](https://github.com/sanjana012s/Leetcode-solution/tree/master/0633-sum-of-square-numbers) |
 | [2125-number-of-laser-beams-in-a-bank](https://github.com/sanjana012s/Leetcode-solution/tree/master/2125-number-of-laser-beams-in-a-bank) |
 | [2160-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/sanjana012s/Leetcode-solution/tree/master/2160-minimum-sum-of-four-digit-number-after-splitting-digits) |
@@ -39,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0220-contains-duplicate-iii](https://github.com/sanjana012s/Leetcode-solution/tree/master/0220-contains-duplicate-iii) |
 | [0324-wiggle-sort-ii](https://github.com/sanjana012s/Leetcode-solution/tree/master/0324-wiggle-sort-ii) |
 | [0347-top-k-frequent-elements](https://github.com/sanjana012s/Leetcode-solution/tree/master/0347-top-k-frequent-elements) |
+| [0486-predict-the-winner](https://github.com/sanjana012s/Leetcode-solution/tree/master/0486-predict-the-winner) |
 | [0525-contiguous-array](https://github.com/sanjana012s/Leetcode-solution/tree/master/0525-contiguous-array) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/sanjana012s/Leetcode-solution/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1094-car-pooling](https://github.com/sanjana012s/Leetcode-solution/tree/master/1094-car-pooling) |
@@ -203,6 +205,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0120-triangle](https://github.com/sanjana012s/Leetcode-solution/tree/master/0120-triangle) |
+| [0486-predict-the-winner](https://github.com/sanjana012s/Leetcode-solution/tree/master/0486-predict-the-winner) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -270,6 +273,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Game Theory
 |  |
 | ------- |
+| [0486-predict-the-winner](https://github.com/sanjana012s/Leetcode-solution/tree/master/0486-predict-the-winner) |
 | [3222-find-the-winning-player-in-coin-game](https://github.com/sanjana012s/Leetcode-solution/tree/master/3222-find-the-winning-player-in-coin-game) |
 ## Backtracking
 |  |
@@ -285,4 +289,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0220-contains-duplicate-iii](https://github.com/sanjana012s/Leetcode-solution/tree/master/0220-contains-duplicate-iii) |
+## Recursion
+|  |
+| ------- |
+| [0486-predict-the-winner](https://github.com/sanjana012s/Leetcode-solution/tree/master/0486-predict-the-winner) |
+## Minimax
+|  |
+| ------- |
+| [0486-predict-the-winner](https://github.com/sanjana012s/Leetcode-solution/tree/master/0486-predict-the-winner) |
+## Zero-Sum Game
+|  |
+| ------- |
+| [0486-predict-the-winner](https://github.com/sanjana012s/Leetcode-solution/tree/master/0486-predict-the-winner) |
 <!---LeetCode Topics End-->
