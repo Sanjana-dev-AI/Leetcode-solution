@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/sanjana012s/Leetcode-solution/tree/master/1877-minimize-maximum-pair-sum-in-array) |
 | [1963-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/sanjana012s/Leetcode-solution/tree/master/1963-minimum-number-of-swaps-to-make-the-string-balanced) |
 | [3194-minimum-average-of-smallest-and-largest-elements](https://github.com/sanjana012s/Leetcode-solution/tree/master/3194-minimum-average-of-smallest-and-largest-elements) |
+| [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/sanjana012s/Leetcode-solution/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 ## Binary Search
 |  |
 | ------- |
@@ -135,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3110-score-of-a-string](https://github.com/sanjana012s/Leetcode-solution/tree/master/3110-score-of-a-string) |
 | [3210-find-the-encrypted-string](https://github.com/sanjana012s/Leetcode-solution/tree/master/3210-find-the-encrypted-string) |
 | [3258-count-substrings-that-satisfy-k-constraint-i](https://github.com/sanjana012s/Leetcode-solution/tree/master/3258-count-substrings-that-satisfy-k-constraint-i) |
+| [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/sanjana012s/Leetcode-solution/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 | [3461-check-if-digits-are-equal-in-string-after-operations-i](https://github.com/sanjana012s/Leetcode-solution/tree/master/3461-check-if-digits-are-equal-in-string-after-operations-i) |
 ## Sorting
 |  |
@@ -184,6 +186,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2160-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/sanjana012s/Leetcode-solution/tree/master/2160-minimum-sum-of-four-digit-number-after-splitting-digits) |
 | [2279-maximum-bags-with-full-capacity-of-rocks](https://github.com/sanjana012s/Leetcode-solution/tree/master/2279-maximum-bags-with-full-capacity-of-rocks) |
 | [3074-apple-redistribution-into-boxes](https://github.com/sanjana012s/Leetcode-solution/tree/master/3074-apple-redistribution-into-boxes) |
+| [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/sanjana012s/Leetcode-solution/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -206,6 +209,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0120-triangle](https://github.com/sanjana012s/Leetcode-solution/tree/master/0120-triangle) |
 | [0486-predict-the-winner](https://github.com/sanjana012s/Leetcode-solution/tree/master/0486-predict-the-winner) |
+| [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/sanjana012s/Leetcode-solution/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
