@@ -274,6 +274,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0133-clone-graph](https://github.com/sanjana012s/Leetcode-solution/tree/master/0133-clone-graph) |
+| [0310-minimum-height-trees](https://github.com/sanjana012s/Leetcode-solution/tree/master/0310-minimum-height-trees) |
 | [3249-count-the-number-of-good-nodes](https://github.com/sanjana012s/Leetcode-solution/tree/master/3249-count-the-number-of-good-nodes) |
 | [3373-maximize-the-number-of-target-nodes-after-connecting-trees-ii](https://github.com/sanjana012s/Leetcode-solution/tree/master/3373-maximize-the-number-of-target-nodes-after-connecting-trees-ii) |
 ## Breadth-First Search
@@ -281,6 +282,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0133-clone-graph](https://github.com/sanjana012s/Leetcode-solution/tree/master/0133-clone-graph) |
 | [0301-remove-invalid-parentheses](https://github.com/sanjana012s/Leetcode-solution/tree/master/0301-remove-invalid-parentheses) |
+| [0310-minimum-height-trees](https://github.com/sanjana012s/Leetcode-solution/tree/master/0310-minimum-height-trees) |
 | [3373-maximize-the-number-of-target-nodes-after-connecting-trees-ii](https://github.com/sanjana012s/Leetcode-solution/tree/master/3373-maximize-the-number-of-target-nodes-after-connecting-trees-ii) |
 ## Combinatorics
 |  |
@@ -330,4 +332,9 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0133-clone-graph](https://github.com/sanjana012s/Leetcode-solution/tree/master/0133-clone-graph) |
+| [0310-minimum-height-trees](https://github.com/sanjana012s/Leetcode-solution/tree/master/0310-minimum-height-trees) |
+## Topological Sort
+|  |
+| ------- |
+| [0310-minimum-height-trees](https://github.com/sanjana012s/Leetcode-solution/tree/master/0310-minimum-height-trees) |
 <!---LeetCode Topics End-->
