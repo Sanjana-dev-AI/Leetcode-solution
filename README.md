@@ -345,4 +345,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0310-minimum-height-trees](https://github.com/sanjana012s/Leetcode-solution/tree/master/0310-minimum-height-trees) |
+## Database
+|  |
+| ------- |
+| [0197-rising-temperature](https://github.com/sanjana012s/Leetcode-solution/tree/master/0197-rising-temperature) |
 <!---LeetCode Topics End-->
