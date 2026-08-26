@@ -145,6 +145,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1963-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/sanjana012s/Leetcode-solution/tree/master/1963-minimum-number-of-swaps-to-make-the-string-balanced) |
 | [2125-number-of-laser-beams-in-a-bank](https://github.com/sanjana012s/Leetcode-solution/tree/master/2125-number-of-laser-beams-in-a-bank) |
 | [2211-count-collisions-on-a-road](https://github.com/sanjana012s/Leetcode-solution/tree/master/2211-count-collisions-on-a-road) |
+| [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/sanjana012s/Leetcode-solution/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
 | [3019-number-of-changing-keys](https://github.com/sanjana012s/Leetcode-solution/tree/master/3019-number-of-changing-keys) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/sanjana012s/Leetcode-solution/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3110-score-of-a-string](https://github.com/sanjana012s/Leetcode-solution/tree/master/3110-score-of-a-string) |
@@ -247,6 +248,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0220-contains-duplicate-iii](https://github.com/sanjana012s/Leetcode-solution/tree/master/0220-contains-duplicate-iii) |
 | [0658-find-k-closest-elements](https://github.com/sanjana012s/Leetcode-solution/tree/master/0658-find-k-closest-elements) |
+| [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/sanjana012s/Leetcode-solution/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/sanjana012s/Leetcode-solution/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3206-alternating-groups-i](https://github.com/sanjana012s/Leetcode-solution/tree/master/3206-alternating-groups-i) |
 | [3258-count-substrings-that-satisfy-k-constraint-i](https://github.com/sanjana012s/Leetcode-solution/tree/master/3258-count-substrings-that-satisfy-k-constraint-i) |
