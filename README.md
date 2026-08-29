@@ -369,6 +369,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0182-duplicate-emails](https://github.com/sanjana012s/Leetcode-solution/tree/master/0182-duplicate-emails) |
 | [0183-customers-who-never-order](https://github.com/sanjana012s/Leetcode-solution/tree/master/0183-customers-who-never-order) |
 | [0184-department-highest-salary](https://github.com/sanjana012s/Leetcode-solution/tree/master/0184-department-highest-salary) |
+| [0196-delete-duplicate-emails](https://github.com/sanjana012s/Leetcode-solution/tree/master/0196-delete-duplicate-emails) |
 | [0197-rising-temperature](https://github.com/sanjana012s/Leetcode-solution/tree/master/0197-rising-temperature) |
 | [0584-find-customer-referee](https://github.com/sanjana012s/Leetcode-solution/tree/master/0584-find-customer-referee) |
 | [0595-big-countries](https://github.com/sanjana012s/Leetcode-solution/tree/master/0595-big-countries) |
