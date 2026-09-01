@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3232-find-if-digit-game-can-be-won](https://github.com/sanjana012s/Leetcode-solution/tree/master/3232-find-if-digit-game-can-be-won) |
 | [3264-final-array-state-after-k-multiplication-operations-i](https://github.com/sanjana012s/Leetcode-solution/tree/master/3264-final-array-state-after-k-multiplication-operations-i) |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/sanjana012s/Leetcode-solution/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
+| [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/sanjana012s/Leetcode-solution/tree/master/3300-minimum-element-after-replacement-with-digit-sum) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/sanjana012s/Leetcode-solution/tree/master/3348-smallest-divisible-digit-product-ii) |
 | [3461-check-if-digits-are-equal-in-string-after-operations-i](https://github.com/sanjana012s/Leetcode-solution/tree/master/3461-check-if-digits-are-equal-in-string-after-operations-i) |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/sanjana012s/Leetcode-solution/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
@@ -101,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3232-find-if-digit-game-can-be-won](https://github.com/sanjana012s/Leetcode-solution/tree/master/3232-find-if-digit-game-can-be-won) |
 | [3264-final-array-state-after-k-multiplication-operations-i](https://github.com/sanjana012s/Leetcode-solution/tree/master/3264-final-array-state-after-k-multiplication-operations-i) |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/sanjana012s/Leetcode-solution/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
+| [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/sanjana012s/Leetcode-solution/tree/master/3300-minimum-element-after-replacement-with-digit-sum) |
 | [3446-sort-matrix-by-diagonals](https://github.com/sanjana012s/Leetcode-solution/tree/master/3446-sort-matrix-by-diagonals) |
 | [3467-transform-array-by-parity](https://github.com/sanjana012s/Leetcode-solution/tree/master/3467-transform-array-by-parity) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/sanjana012s/Leetcode-solution/tree/master/3471-find-the-largest-almost-missing-integer) |
