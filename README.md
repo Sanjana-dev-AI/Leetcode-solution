@@ -186,6 +186,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3019-number-of-changing-keys](https://github.com/sanjana012s/Leetcode-solution/tree/master/3019-number-of-changing-keys) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/sanjana012s/Leetcode-solution/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3110-score-of-a-string](https://github.com/sanjana012s/Leetcode-solution/tree/master/3110-score-of-a-string) |
+| [3136-valid-word](https://github.com/sanjana012s/Leetcode-solution/tree/master/3136-valid-word) |
 | [3210-find-the-encrypted-string](https://github.com/sanjana012s/Leetcode-solution/tree/master/3210-find-the-encrypted-string) |
 | [3258-count-substrings-that-satisfy-k-constraint-i](https://github.com/sanjana012s/Leetcode-solution/tree/master/3258-count-substrings-that-satisfy-k-constraint-i) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/sanjana012s/Leetcode-solution/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
