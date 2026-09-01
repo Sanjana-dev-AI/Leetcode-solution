@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1140-stone-game-ii](https://github.com/sanjana012s/Leetcode-solution/tree/master/1140-stone-game-ii) |
 | [2125-number-of-laser-beams-in-a-bank](https://github.com/sanjana012s/Leetcode-solution/tree/master/2125-number-of-laser-beams-in-a-bank) |
 | [2160-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/sanjana012s/Leetcode-solution/tree/master/2160-minimum-sum-of-four-digit-number-after-splitting-digits) |
+| [3079-find-the-sum-of-encrypted-integers](https://github.com/sanjana012s/Leetcode-solution/tree/master/3079-find-the-sum-of-encrypted-integers) |
 | [3222-find-the-winning-player-in-coin-game](https://github.com/sanjana012s/Leetcode-solution/tree/master/3222-find-the-winning-player-in-coin-game) |
 | [3232-find-if-digit-game-can-be-won](https://github.com/sanjana012s/Leetcode-solution/tree/master/3232-find-if-digit-game-can-be-won) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/sanjana012s/Leetcode-solution/tree/master/3348-smallest-divisible-digit-product-ii) |
@@ -84,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3065-minimum-operations-to-exceed-threshold-value-i](https://github.com/sanjana012s/Leetcode-solution/tree/master/3065-minimum-operations-to-exceed-threshold-value-i) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/sanjana012s/Leetcode-solution/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3074-apple-redistribution-into-boxes](https://github.com/sanjana012s/Leetcode-solution/tree/master/3074-apple-redistribution-into-boxes) |
+| [3079-find-the-sum-of-encrypted-integers](https://github.com/sanjana012s/Leetcode-solution/tree/master/3079-find-the-sum-of-encrypted-integers) |
 | [3113-find-the-number-of-subarrays-where-boundary-elements-are-maximum](https://github.com/sanjana012s/Leetcode-solution/tree/master/3113-find-the-number-of-subarrays-where-boundary-elements-are-maximum) |
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/sanjana012s/Leetcode-solution/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
 | [3162-find-the-number-of-good-pairs-i](https://github.com/sanjana012s/Leetcode-solution/tree/master/3162-find-the-number-of-good-pairs-i) |
