@@ -143,6 +143,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3162-find-the-number-of-good-pairs-i](https://github.com/sanjana012s/Leetcode-solution/tree/master/3162-find-the-number-of-good-pairs-i) |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/sanjana012s/Leetcode-solution/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
 | [3318-find-x-sum-of-all-k-long-subarrays-i](https://github.com/sanjana012s/Leetcode-solution/tree/master/3318-find-x-sum-of-all-k-long-subarrays-i) |
+| [3438-find-valid-pair-of-adjacent-digits-in-string](https://github.com/sanjana012s/Leetcode-solution/tree/master/3438-find-valid-pair-of-adjacent-digits-in-string) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/sanjana012s/Leetcode-solution/tree/master/3471-find-the-largest-almost-missing-integer) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/sanjana012s/Leetcode-solution/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/sanjana012s/Leetcode-solution/tree/master/3718-smallest-missing-multiple-of-k) |
@@ -197,6 +198,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3258-count-substrings-that-satisfy-k-constraint-i](https://github.com/sanjana012s/Leetcode-solution/tree/master/3258-count-substrings-that-satisfy-k-constraint-i) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/sanjana012s/Leetcode-solution/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/sanjana012s/Leetcode-solution/tree/master/3348-smallest-divisible-digit-product-ii) |
+| [3438-find-valid-pair-of-adjacent-digits-in-string](https://github.com/sanjana012s/Leetcode-solution/tree/master/3438-find-valid-pair-of-adjacent-digits-in-string) |
 | [3461-check-if-digits-are-equal-in-string-after-operations-i](https://github.com/sanjana012s/Leetcode-solution/tree/master/3461-check-if-digits-are-equal-in-string-after-operations-i) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/sanjana012s/Leetcode-solution/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 | [3734-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/sanjana012s/Leetcode-solution/tree/master/3734-lexicographically-smallest-palindromic-permutation-greater-than-target) |
@@ -236,6 +238,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2248-intersection-of-multiple-arrays](https://github.com/sanjana012s/Leetcode-solution/tree/master/2248-intersection-of-multiple-arrays) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/sanjana012s/Leetcode-solution/tree/master/3005-count-elements-with-maximum-frequency) |
 | [3046-split-the-array](https://github.com/sanjana012s/Leetcode-solution/tree/master/3046-split-the-array) |
+| [3438-find-valid-pair-of-adjacent-digits-in-string](https://github.com/sanjana012s/Leetcode-solution/tree/master/3438-find-valid-pair-of-adjacent-digits-in-string) |
 | [3467-transform-array-by-parity](https://github.com/sanjana012s/Leetcode-solution/tree/master/3467-transform-array-by-parity) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/sanjana012s/Leetcode-solution/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 | [3843-first-element-with-unique-frequency](https://github.com/sanjana012s/Leetcode-solution/tree/master/3843-first-element-with-unique-frequency) |
