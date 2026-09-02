@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/sanjana012s/Leetcode-solution/tree/master/0048-rotate-image) |
 | [0486-predict-the-winner](https://github.com/sanjana012s/Leetcode-solution/tree/master/0486-predict-the-winner) |
 | [0633-sum-of-square-numbers](https://github.com/sanjana012s/Leetcode-solution/tree/master/0633-sum-of-square-numbers) |
+| [1025-divisor-game](https://github.com/sanjana012s/Leetcode-solution/tree/master/1025-divisor-game) |
 | [1140-stone-game-ii](https://github.com/sanjana012s/Leetcode-solution/tree/master/1140-stone-game-ii) |
 | [2125-number-of-laser-beams-in-a-bank](https://github.com/sanjana012s/Leetcode-solution/tree/master/2125-number-of-laser-beams-in-a-bank) |
 | [2160-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/sanjana012s/Leetcode-solution/tree/master/2160-minimum-sum-of-four-digit-number-after-splitting-digits) |
@@ -278,6 +279,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0120-triangle](https://github.com/sanjana012s/Leetcode-solution/tree/master/0120-triangle) |
 | [0198-house-robber](https://github.com/sanjana012s/Leetcode-solution/tree/master/0198-house-robber) |
 | [0486-predict-the-winner](https://github.com/sanjana012s/Leetcode-solution/tree/master/0486-predict-the-winner) |
+| [1025-divisor-game](https://github.com/sanjana012s/Leetcode-solution/tree/master/1025-divisor-game) |
 | [1140-stone-game-ii](https://github.com/sanjana012s/Leetcode-solution/tree/master/1140-stone-game-ii) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/sanjana012s/Leetcode-solution/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 ## Heap (Priority Queue)
@@ -371,6 +373,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0486-predict-the-winner](https://github.com/sanjana012s/Leetcode-solution/tree/master/0486-predict-the-winner) |
+| [1025-divisor-game](https://github.com/sanjana012s/Leetcode-solution/tree/master/1025-divisor-game) |
 | [1140-stone-game-ii](https://github.com/sanjana012s/Leetcode-solution/tree/master/1140-stone-game-ii) |
 | [3222-find-the-winning-player-in-coin-game](https://github.com/sanjana012s/Leetcode-solution/tree/master/3222-find-the-winning-player-in-coin-game) |
 ## Backtracking
@@ -433,4 +436,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0705-design-hashset](https://github.com/sanjana012s/Leetcode-solution/tree/master/0705-design-hashset) |
+## Brainteaser
+|  |
+| ------- |
+| [1025-divisor-game](https://github.com/sanjana012s/Leetcode-solution/tree/master/1025-divisor-game) |
+## Impartial Game
+|  |
+| ------- |
+| [1025-divisor-game](https://github.com/sanjana012s/Leetcode-solution/tree/master/1025-divisor-game) |
 <!---LeetCode Topics End-->
