@@ -170,6 +170,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3028-ant-on-the-boundary](https://github.com/sanjana012s/Leetcode-solution/tree/master/3028-ant-on-the-boundary) |
 | [3038-maximum-number-of-operations-with-the-same-score-i](https://github.com/sanjana012s/Leetcode-solution/tree/master/3038-maximum-number-of-operations-with-the-same-score-i) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/sanjana012s/Leetcode-solution/tree/master/3069-distribute-elements-into-two-arrays-i) |
+| [3174-clear-digits](https://github.com/sanjana012s/Leetcode-solution/tree/master/3174-clear-digits) |
 | [3222-find-the-winning-player-in-coin-game](https://github.com/sanjana012s/Leetcode-solution/tree/master/3222-find-the-winning-player-in-coin-game) |
 | [3264-final-array-state-after-k-multiplication-operations-i](https://github.com/sanjana012s/Leetcode-solution/tree/master/3264-final-array-state-after-k-multiplication-operations-i) |
 | [3354-make-array-elements-equal-to-zero](https://github.com/sanjana012s/Leetcode-solution/tree/master/3354-make-array-elements-equal-to-zero) |
@@ -191,6 +192,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/sanjana012s/Leetcode-solution/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3110-score-of-a-string](https://github.com/sanjana012s/Leetcode-solution/tree/master/3110-score-of-a-string) |
 | [3136-valid-word](https://github.com/sanjana012s/Leetcode-solution/tree/master/3136-valid-word) |
+| [3174-clear-digits](https://github.com/sanjana012s/Leetcode-solution/tree/master/3174-clear-digits) |
 | [3210-find-the-encrypted-string](https://github.com/sanjana012s/Leetcode-solution/tree/master/3210-find-the-encrypted-string) |
 | [3258-count-substrings-that-satisfy-k-constraint-i](https://github.com/sanjana012s/Leetcode-solution/tree/master/3258-count-substrings-that-satisfy-k-constraint-i) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/sanjana012s/Leetcode-solution/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
@@ -273,6 +275,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2104-sum-of-subarray-ranges](https://github.com/sanjana012s/Leetcode-solution/tree/master/2104-sum-of-subarray-ranges) |
 | [2211-count-collisions-on-a-road](https://github.com/sanjana012s/Leetcode-solution/tree/master/2211-count-collisions-on-a-road) |
 | [3113-find-the-number-of-subarrays-where-boundary-elements-are-maximum](https://github.com/sanjana012s/Leetcode-solution/tree/master/3113-find-the-number-of-subarrays-where-boundary-elements-are-maximum) |
+| [3174-clear-digits](https://github.com/sanjana012s/Leetcode-solution/tree/master/3174-clear-digits) |
 ## Dynamic Programming
 |  |
 | ------- |
