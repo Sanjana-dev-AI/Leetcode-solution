@@ -41,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/sanjana012s/Leetcode-solution/tree/master/1877-minimize-maximum-pair-sum-in-array) |
 | [1960-maximum-product-of-the-length-of-two-palindromic-substrings](https://github.com/sanjana012s/Leetcode-solution/tree/master/1960-maximum-product-of-the-length-of-two-palindromic-substrings) |
 | [1963-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/sanjana012s/Leetcode-solution/tree/master/1963-minimum-number-of-swaps-to-make-the-string-balanced) |
+| [3006-find-beautiful-indices-in-the-given-array-i](https://github.com/sanjana012s/Leetcode-solution/tree/master/3006-find-beautiful-indices-in-the-given-array-i) |
 | [3194-minimum-average-of-smallest-and-largest-elements](https://github.com/sanjana012s/Leetcode-solution/tree/master/3194-minimum-average-of-smallest-and-largest-elements) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/sanjana012s/Leetcode-solution/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 | [3734-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/sanjana012s/Leetcode-solution/tree/master/3734-lexicographically-smallest-palindromic-permutation-greater-than-target) |
@@ -51,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0658-find-k-closest-elements](https://github.com/sanjana012s/Leetcode-solution/tree/master/0658-find-k-closest-elements) |
 | [1044-longest-duplicate-substring](https://github.com/sanjana012s/Leetcode-solution/tree/master/1044-longest-duplicate-substring) |
 | [1157-online-majority-element-in-subarray](https://github.com/sanjana012s/Leetcode-solution/tree/master/1157-online-majority-element-in-subarray) |
+| [3006-find-beautiful-indices-in-the-given-array-i](https://github.com/sanjana012s/Leetcode-solution/tree/master/3006-find-beautiful-indices-in-the-given-array-i) |
 | [3113-find-the-number-of-subarrays-where-boundary-elements-are-maximum](https://github.com/sanjana012s/Leetcode-solution/tree/master/3113-find-the-number-of-subarrays-where-boundary-elements-are-maximum) |
 ## Array
 |  |
@@ -224,6 +226,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2125-number-of-laser-beams-in-a-bank](https://github.com/sanjana012s/Leetcode-solution/tree/master/2125-number-of-laser-beams-in-a-bank) |
 | [2211-count-collisions-on-a-road](https://github.com/sanjana012s/Leetcode-solution/tree/master/2211-count-collisions-on-a-road) |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/sanjana012s/Leetcode-solution/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
+| [3006-find-beautiful-indices-in-the-given-array-i](https://github.com/sanjana012s/Leetcode-solution/tree/master/3006-find-beautiful-indices-in-the-given-array-i) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/sanjana012s/Leetcode-solution/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3019-number-of-changing-keys](https://github.com/sanjana012s/Leetcode-solution/tree/master/3019-number-of-changing-keys) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/sanjana012s/Leetcode-solution/tree/master/3090-maximum-length-substring-with-two-occurrences) |
@@ -505,6 +508,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0705-design-hashset](https://github.com/sanjana012s/Leetcode-solution/tree/master/0705-design-hashset) |
 | [1044-longest-duplicate-substring](https://github.com/sanjana012s/Leetcode-solution/tree/master/1044-longest-duplicate-substring) |
 | [1960-maximum-product-of-the-length-of-two-palindromic-substrings](https://github.com/sanjana012s/Leetcode-solution/tree/master/1960-maximum-product-of-the-length-of-two-palindromic-substrings) |
+| [3006-find-beautiful-indices-in-the-given-array-i](https://github.com/sanjana012s/Leetcode-solution/tree/master/3006-find-beautiful-indices-in-the-given-array-i) |
 ## Brainteaser
 |  |
 | ------- |
@@ -559,11 +563,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0214-shortest-palindrome](https://github.com/sanjana012s/Leetcode-solution/tree/master/0214-shortest-palindrome) |
 | [1044-longest-duplicate-substring](https://github.com/sanjana012s/Leetcode-solution/tree/master/1044-longest-duplicate-substring) |
 | [1960-maximum-product-of-the-length-of-two-palindromic-substrings](https://github.com/sanjana012s/Leetcode-solution/tree/master/1960-maximum-product-of-the-length-of-two-palindromic-substrings) |
+| [3006-find-beautiful-indices-in-the-given-array-i](https://github.com/sanjana012s/Leetcode-solution/tree/master/3006-find-beautiful-indices-in-the-given-array-i) |
 ## String Matching
 |  |
 | ------- |
 | [0214-shortest-palindrome](https://github.com/sanjana012s/Leetcode-solution/tree/master/0214-shortest-palindrome) |
 | [0686-repeated-string-match](https://github.com/sanjana012s/Leetcode-solution/tree/master/0686-repeated-string-match) |
+| [3006-find-beautiful-indices-in-the-given-array-i](https://github.com/sanjana012s/Leetcode-solution/tree/master/3006-find-beautiful-indices-in-the-given-array-i) |
 ## Manacher
 |  |
 | ------- |
@@ -576,11 +582,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0214-shortest-palindrome](https://github.com/sanjana012s/Leetcode-solution/tree/master/0214-shortest-palindrome) |
 | [0686-repeated-string-match](https://github.com/sanjana012s/Leetcode-solution/tree/master/0686-repeated-string-match) |
 | [1044-longest-duplicate-substring](https://github.com/sanjana012s/Leetcode-solution/tree/master/1044-longest-duplicate-substring) |
+| [3006-find-beautiful-indices-in-the-given-array-i](https://github.com/sanjana012s/Leetcode-solution/tree/master/3006-find-beautiful-indices-in-the-given-array-i) |
 ## Knuth–Morris–Pratt Algorithm
 |  |
 | ------- |
 | [0214-shortest-palindrome](https://github.com/sanjana012s/Leetcode-solution/tree/master/0214-shortest-palindrome) |
 | [0686-repeated-string-match](https://github.com/sanjana012s/Leetcode-solution/tree/master/0686-repeated-string-match) |
+| [3006-find-beautiful-indices-in-the-given-array-i](https://github.com/sanjana012s/Leetcode-solution/tree/master/3006-find-beautiful-indices-in-the-given-array-i) |
 ## Palindromic Tree
 |  |
 | ------- |
@@ -591,6 +599,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0187-repeated-dna-sequences](https://github.com/sanjana012s/Leetcode-solution/tree/master/0187-repeated-dna-sequences) |
 | [0686-repeated-string-match](https://github.com/sanjana012s/Leetcode-solution/tree/master/0686-repeated-string-match) |
 | [1044-longest-duplicate-substring](https://github.com/sanjana012s/Leetcode-solution/tree/master/1044-longest-duplicate-substring) |
+| [3006-find-beautiful-indices-in-the-given-array-i](https://github.com/sanjana012s/Leetcode-solution/tree/master/3006-find-beautiful-indices-in-the-given-array-i) |
 ## Suffix Array
 |  |
 | ------- |
