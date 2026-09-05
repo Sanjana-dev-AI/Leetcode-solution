@@ -53,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0658-find-k-closest-elements](https://github.com/sanjana012s/Leetcode-solution/tree/master/0658-find-k-closest-elements) |
 | [1044-longest-duplicate-substring](https://github.com/sanjana012s/Leetcode-solution/tree/master/1044-longest-duplicate-substring) |
 | [1157-online-majority-element-in-subarray](https://github.com/sanjana012s/Leetcode-solution/tree/master/1157-online-majority-element-in-subarray) |
+| [2223-sum-of-scores-of-built-strings](https://github.com/sanjana012s/Leetcode-solution/tree/master/2223-sum-of-scores-of-built-strings) |
 | [3006-find-beautiful-indices-in-the-given-array-i](https://github.com/sanjana012s/Leetcode-solution/tree/master/3006-find-beautiful-indices-in-the-given-array-i) |
 | [3113-find-the-number-of-subarrays-where-boundary-elements-are-maximum](https://github.com/sanjana012s/Leetcode-solution/tree/master/3113-find-the-number-of-subarrays-where-boundary-elements-are-maximum) |
 ## Array
@@ -232,6 +233,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1963-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/sanjana012s/Leetcode-solution/tree/master/1963-minimum-number-of-swaps-to-make-the-string-balanced) |
 | [2125-number-of-laser-beams-in-a-bank](https://github.com/sanjana012s/Leetcode-solution/tree/master/2125-number-of-laser-beams-in-a-bank) |
 | [2211-count-collisions-on-a-road](https://github.com/sanjana012s/Leetcode-solution/tree/master/2211-count-collisions-on-a-road) |
+| [2223-sum-of-scores-of-built-strings](https://github.com/sanjana012s/Leetcode-solution/tree/master/2223-sum-of-scores-of-built-strings) |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/sanjana012s/Leetcode-solution/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
 | [3006-find-beautiful-indices-in-the-given-array-i](https://github.com/sanjana012s/Leetcode-solution/tree/master/3006-find-beautiful-indices-in-the-given-array-i) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/sanjana012s/Leetcode-solution/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
@@ -519,6 +521,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1044-longest-duplicate-substring](https://github.com/sanjana012s/Leetcode-solution/tree/master/1044-longest-duplicate-substring) |
 | [1392-longest-happy-prefix](https://github.com/sanjana012s/Leetcode-solution/tree/master/1392-longest-happy-prefix) |
 | [1960-maximum-product-of-the-length-of-two-palindromic-substrings](https://github.com/sanjana012s/Leetcode-solution/tree/master/1960-maximum-product-of-the-length-of-two-palindromic-substrings) |
+| [2223-sum-of-scores-of-built-strings](https://github.com/sanjana012s/Leetcode-solution/tree/master/2223-sum-of-scores-of-built-strings) |
 | [3006-find-beautiful-indices-in-the-given-array-i](https://github.com/sanjana012s/Leetcode-solution/tree/master/3006-find-beautiful-indices-in-the-given-array-i) |
 | [3045-count-prefix-and-suffix-pairs-ii](https://github.com/sanjana012s/Leetcode-solution/tree/master/3045-count-prefix-and-suffix-pairs-ii) |
 ## Brainteaser
@@ -576,6 +579,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1044-longest-duplicate-substring](https://github.com/sanjana012s/Leetcode-solution/tree/master/1044-longest-duplicate-substring) |
 | [1392-longest-happy-prefix](https://github.com/sanjana012s/Leetcode-solution/tree/master/1392-longest-happy-prefix) |
 | [1960-maximum-product-of-the-length-of-two-palindromic-substrings](https://github.com/sanjana012s/Leetcode-solution/tree/master/1960-maximum-product-of-the-length-of-two-palindromic-substrings) |
+| [2223-sum-of-scores-of-built-strings](https://github.com/sanjana012s/Leetcode-solution/tree/master/2223-sum-of-scores-of-built-strings) |
 | [3006-find-beautiful-indices-in-the-given-array-i](https://github.com/sanjana012s/Leetcode-solution/tree/master/3006-find-beautiful-indices-in-the-given-array-i) |
 | [3045-count-prefix-and-suffix-pairs-ii](https://github.com/sanjana012s/Leetcode-solution/tree/master/3045-count-prefix-and-suffix-pairs-ii) |
 ## String Matching
@@ -586,6 +590,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1023-camelcase-matching](https://github.com/sanjana012s/Leetcode-solution/tree/master/1023-camelcase-matching) |
 | [1392-longest-happy-prefix](https://github.com/sanjana012s/Leetcode-solution/tree/master/1392-longest-happy-prefix) |
 | [1397-find-all-good-strings](https://github.com/sanjana012s/Leetcode-solution/tree/master/1397-find-all-good-strings) |
+| [2223-sum-of-scores-of-built-strings](https://github.com/sanjana012s/Leetcode-solution/tree/master/2223-sum-of-scores-of-built-strings) |
 | [3006-find-beautiful-indices-in-the-given-array-i](https://github.com/sanjana012s/Leetcode-solution/tree/master/3006-find-beautiful-indices-in-the-given-array-i) |
 | [3045-count-prefix-and-suffix-pairs-ii](https://github.com/sanjana012s/Leetcode-solution/tree/master/3045-count-prefix-and-suffix-pairs-ii) |
 ## Manacher
@@ -601,6 +606,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0686-repeated-string-match](https://github.com/sanjana012s/Leetcode-solution/tree/master/0686-repeated-string-match) |
 | [1044-longest-duplicate-substring](https://github.com/sanjana012s/Leetcode-solution/tree/master/1044-longest-duplicate-substring) |
 | [1392-longest-happy-prefix](https://github.com/sanjana012s/Leetcode-solution/tree/master/1392-longest-happy-prefix) |
+| [2223-sum-of-scores-of-built-strings](https://github.com/sanjana012s/Leetcode-solution/tree/master/2223-sum-of-scores-of-built-strings) |
 | [3006-find-beautiful-indices-in-the-given-array-i](https://github.com/sanjana012s/Leetcode-solution/tree/master/3006-find-beautiful-indices-in-the-given-array-i) |
 | [3045-count-prefix-and-suffix-pairs-ii](https://github.com/sanjana012s/Leetcode-solution/tree/master/3045-count-prefix-and-suffix-pairs-ii) |
 ## Knuth–Morris–Pratt Algorithm
@@ -609,6 +615,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0214-shortest-palindrome](https://github.com/sanjana012s/Leetcode-solution/tree/master/0214-shortest-palindrome) |
 | [0686-repeated-string-match](https://github.com/sanjana012s/Leetcode-solution/tree/master/0686-repeated-string-match) |
 | [1392-longest-happy-prefix](https://github.com/sanjana012s/Leetcode-solution/tree/master/1392-longest-happy-prefix) |
+| [2223-sum-of-scores-of-built-strings](https://github.com/sanjana012s/Leetcode-solution/tree/master/2223-sum-of-scores-of-built-strings) |
 | [3006-find-beautiful-indices-in-the-given-array-i](https://github.com/sanjana012s/Leetcode-solution/tree/master/3006-find-beautiful-indices-in-the-given-array-i) |
 ## Palindromic Tree
 |  |
@@ -625,6 +632,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1044-longest-duplicate-substring](https://github.com/sanjana012s/Leetcode-solution/tree/master/1044-longest-duplicate-substring) |
+| [2223-sum-of-scores-of-built-strings](https://github.com/sanjana012s/Leetcode-solution/tree/master/2223-sum-of-scores-of-built-strings) |
 ## Suffix Automaton
 |  |
 | ------- |
