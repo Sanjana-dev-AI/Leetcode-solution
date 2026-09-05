@@ -78,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0705-design-hashset](https://github.com/sanjana012s/Leetcode-solution/tree/master/0705-design-hashset) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/sanjana012s/Leetcode-solution/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1005-maximize-sum-of-array-after-k-negations](https://github.com/sanjana012s/Leetcode-solution/tree/master/1005-maximize-sum-of-array-after-k-negations) |
+| [1013-partition-array-into-three-parts-with-equal-sum](https://github.com/sanjana012s/Leetcode-solution/tree/master/1013-partition-array-into-three-parts-with-equal-sum) |
 | [1023-camelcase-matching](https://github.com/sanjana012s/Leetcode-solution/tree/master/1023-camelcase-matching) |
 | [1051-height-checker](https://github.com/sanjana012s/Leetcode-solution/tree/master/1051-height-checker) |
 | [1094-car-pooling](https://github.com/sanjana012s/Leetcode-solution/tree/master/1094-car-pooling) |
@@ -311,6 +312,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0324-wiggle-sort-ii](https://github.com/sanjana012s/Leetcode-solution/tree/master/0324-wiggle-sort-ii) |
 | [0409-longest-palindrome](https://github.com/sanjana012s/Leetcode-solution/tree/master/0409-longest-palindrome) |
 | [1005-maximize-sum-of-array-after-k-negations](https://github.com/sanjana012s/Leetcode-solution/tree/master/1005-maximize-sum-of-array-after-k-negations) |
+| [1013-partition-array-into-three-parts-with-equal-sum](https://github.com/sanjana012s/Leetcode-solution/tree/master/1013-partition-array-into-three-parts-with-equal-sum) |
 | [1433-check-if-a-string-can-break-another-string](https://github.com/sanjana012s/Leetcode-solution/tree/master/1433-check-if-a-string-can-break-another-string) |
 | [1465-maximum-area-of-a-piece-of-cake-after-horizontal-and-vertical-cuts](https://github.com/sanjana012s/Leetcode-solution/tree/master/1465-maximum-area-of-a-piece-of-cake-after-horizontal-and-vertical-cuts) |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/sanjana012s/Leetcode-solution/tree/master/1877-minimize-maximum-pair-sum-in-array) |
