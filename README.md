@@ -218,6 +218,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0115-distinct-subsequences](https://github.com/sanjana012s/Leetcode-solution/tree/master/0115-distinct-subsequences) |
 | [0187-repeated-dna-sequences](https://github.com/sanjana012s/Leetcode-solution/tree/master/0187-repeated-dna-sequences) |
 | [0214-shortest-palindrome](https://github.com/sanjana012s/Leetcode-solution/tree/master/0214-shortest-palindrome) |
 | [0241-different-ways-to-add-parentheses](https://github.com/sanjana012s/Leetcode-solution/tree/master/0241-different-ways-to-add-parentheses) |
@@ -349,6 +350,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0115-distinct-subsequences](https://github.com/sanjana012s/Leetcode-solution/tree/master/0115-distinct-subsequences) |
 | [0120-triangle](https://github.com/sanjana012s/Leetcode-solution/tree/master/0120-triangle) |
 | [0198-house-robber](https://github.com/sanjana012s/Leetcode-solution/tree/master/0198-house-robber) |
 | [0241-different-ways-to-add-parentheses](https://github.com/sanjana012s/Leetcode-solution/tree/master/0241-different-ways-to-add-parentheses) |
