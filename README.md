@@ -225,6 +225,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0301-remove-invalid-parentheses](https://github.com/sanjana012s/Leetcode-solution/tree/master/0301-remove-invalid-parentheses) |
 | [0409-longest-palindrome](https://github.com/sanjana012s/Leetcode-solution/tree/master/0409-longest-palindrome) |
 | [0686-repeated-string-match](https://github.com/sanjana012s/Leetcode-solution/tree/master/0686-repeated-string-match) |
+| [0940-distinct-subsequences-ii](https://github.com/sanjana012s/Leetcode-solution/tree/master/0940-distinct-subsequences-ii) |
 | [1023-camelcase-matching](https://github.com/sanjana012s/Leetcode-solution/tree/master/1023-camelcase-matching) |
 | [1044-longest-duplicate-substring](https://github.com/sanjana012s/Leetcode-solution/tree/master/1044-longest-duplicate-substring) |
 | [1108-defanging-an-ip-address](https://github.com/sanjana012s/Leetcode-solution/tree/master/1108-defanging-an-ip-address) |
@@ -355,6 +356,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0198-house-robber](https://github.com/sanjana012s/Leetcode-solution/tree/master/0198-house-robber) |
 | [0241-different-ways-to-add-parentheses](https://github.com/sanjana012s/Leetcode-solution/tree/master/0241-different-ways-to-add-parentheses) |
 | [0486-predict-the-winner](https://github.com/sanjana012s/Leetcode-solution/tree/master/0486-predict-the-winner) |
+| [0940-distinct-subsequences-ii](https://github.com/sanjana012s/Leetcode-solution/tree/master/0940-distinct-subsequences-ii) |
 | [1025-divisor-game](https://github.com/sanjana012s/Leetcode-solution/tree/master/1025-divisor-game) |
 | [1140-stone-game-ii](https://github.com/sanjana012s/Leetcode-solution/tree/master/1140-stone-game-ii) |
 | [1397-find-all-good-strings](https://github.com/sanjana012s/Leetcode-solution/tree/master/1397-find-all-good-strings) |
