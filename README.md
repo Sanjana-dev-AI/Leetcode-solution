@@ -79,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0525-contiguous-array](https://github.com/sanjana012s/Leetcode-solution/tree/master/0525-contiguous-array) |
 | [0658-find-k-closest-elements](https://github.com/sanjana012s/Leetcode-solution/tree/master/0658-find-k-closest-elements) |
 | [0705-design-hashset](https://github.com/sanjana012s/Leetcode-solution/tree/master/0705-design-hashset) |
+| [0835-image-overlap](https://github.com/sanjana012s/Leetcode-solution/tree/master/0835-image-overlap) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/sanjana012s/Leetcode-solution/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1005-maximize-sum-of-array-after-k-negations](https://github.com/sanjana012s/Leetcode-solution/tree/master/1005-maximize-sum-of-array-after-k-negations) |
 | [1013-partition-array-into-three-parts-with-equal-sum](https://github.com/sanjana012s/Leetcode-solution/tree/master/1013-partition-array-into-three-parts-with-equal-sum) |
@@ -196,6 +197,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/sanjana012s/Leetcode-solution/tree/master/0048-rotate-image) |
+| [0835-image-overlap](https://github.com/sanjana012s/Leetcode-solution/tree/master/0835-image-overlap) |
 | [2125-number-of-laser-beams-in-a-bank](https://github.com/sanjana012s/Leetcode-solution/tree/master/2125-number-of-laser-beams-in-a-bank) |
 | [2352-equal-row-and-column-pairs](https://github.com/sanjana012s/Leetcode-solution/tree/master/2352-equal-row-and-column-pairs) |
 | [2679-sum-in-a-matrix](https://github.com/sanjana012s/Leetcode-solution/tree/master/2679-sum-in-a-matrix) |
