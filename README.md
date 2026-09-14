@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0241-different-ways-to-add-parentheses](https://github.com/sanjana012s/Leetcode-solution/tree/master/0241-different-ways-to-add-parentheses) |
 | [0486-predict-the-winner](https://github.com/sanjana012s/Leetcode-solution/tree/master/0486-predict-the-winner) |
 | [0633-sum-of-square-numbers](https://github.com/sanjana012s/Leetcode-solution/tree/master/0633-sum-of-square-numbers) |
+| [0836-rectangle-overlap](https://github.com/sanjana012s/Leetcode-solution/tree/master/0836-rectangle-overlap) |
 | [1025-divisor-game](https://github.com/sanjana012s/Leetcode-solution/tree/master/1025-divisor-game) |
 | [1140-stone-game-ii](https://github.com/sanjana012s/Leetcode-solution/tree/master/1140-stone-game-ii) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/sanjana012s/Leetcode-solution/tree/master/1588-sum-of-all-odd-length-subarrays) |
@@ -677,4 +678,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/sanjana012s/Leetcode-solution/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
+## Geometry
+|  |
+| ------- |
+| [0836-rectangle-overlap](https://github.com/sanjana012s/Leetcode-solution/tree/master/0836-rectangle-overlap) |
 <!---LeetCode Topics End-->
