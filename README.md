@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0086-partition-list](https://github.com/sanjana012s/Leetcode-solution/tree/master/0086-partition-list) |
 | [0202-happy-number](https://github.com/sanjana012s/Leetcode-solution/tree/master/0202-happy-number) |
 | [0392-is-subsequence](https://github.com/sanjana012s/Leetcode-solution/tree/master/0392-is-subsequence) |
+| [0455-assign-cookies](https://github.com/sanjana012s/Leetcode-solution/tree/master/0455-assign-cookies) |
 | [0633-sum-of-square-numbers](https://github.com/sanjana012s/Leetcode-solution/tree/master/0633-sum-of-square-numbers) |
 | [0658-find-k-closest-elements](https://github.com/sanjana012s/Leetcode-solution/tree/master/0658-find-k-closest-elements) |
 | [1023-camelcase-matching](https://github.com/sanjana012s/Leetcode-solution/tree/master/1023-camelcase-matching) |
@@ -79,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0229-majority-element-ii](https://github.com/sanjana012s/Leetcode-solution/tree/master/0229-majority-element-ii) |
 | [0324-wiggle-sort-ii](https://github.com/sanjana012s/Leetcode-solution/tree/master/0324-wiggle-sort-ii) |
 | [0347-top-k-frequent-elements](https://github.com/sanjana012s/Leetcode-solution/tree/master/0347-top-k-frequent-elements) |
+| [0455-assign-cookies](https://github.com/sanjana012s/Leetcode-solution/tree/master/0455-assign-cookies) |
 | [0486-predict-the-winner](https://github.com/sanjana012s/Leetcode-solution/tree/master/0486-predict-the-winner) |
 | [0525-contiguous-array](https://github.com/sanjana012s/Leetcode-solution/tree/master/0525-contiguous-array) |
 | [0658-find-k-closest-elements](https://github.com/sanjana012s/Leetcode-solution/tree/master/0658-find-k-closest-elements) |
@@ -284,6 +286,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0229-majority-element-ii](https://github.com/sanjana012s/Leetcode-solution/tree/master/0229-majority-element-ii) |
 | [0324-wiggle-sort-ii](https://github.com/sanjana012s/Leetcode-solution/tree/master/0324-wiggle-sort-ii) |
 | [0347-top-k-frequent-elements](https://github.com/sanjana012s/Leetcode-solution/tree/master/0347-top-k-frequent-elements) |
+| [0455-assign-cookies](https://github.com/sanjana012s/Leetcode-solution/tree/master/0455-assign-cookies) |
 | [0658-find-k-closest-elements](https://github.com/sanjana012s/Leetcode-solution/tree/master/0658-find-k-closest-elements) |
 | [1005-maximize-sum-of-array-after-k-negations](https://github.com/sanjana012s/Leetcode-solution/tree/master/1005-maximize-sum-of-array-after-k-negations) |
 | [1051-height-checker](https://github.com/sanjana012s/Leetcode-solution/tree/master/1051-height-checker) |
@@ -328,6 +331,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0324-wiggle-sort-ii](https://github.com/sanjana012s/Leetcode-solution/tree/master/0324-wiggle-sort-ii) |
 | [0409-longest-palindrome](https://github.com/sanjana012s/Leetcode-solution/tree/master/0409-longest-palindrome) |
+| [0455-assign-cookies](https://github.com/sanjana012s/Leetcode-solution/tree/master/0455-assign-cookies) |
 | [1005-maximize-sum-of-array-after-k-negations](https://github.com/sanjana012s/Leetcode-solution/tree/master/1005-maximize-sum-of-array-after-k-negations) |
 | [1013-partition-array-into-three-parts-with-equal-sum](https://github.com/sanjana012s/Leetcode-solution/tree/master/1013-partition-array-into-three-parts-with-equal-sum) |
 | [1433-check-if-a-string-can-break-another-string](https://github.com/sanjana012s/Leetcode-solution/tree/master/1433-check-if-a-string-can-break-another-string) |
@@ -596,6 +600,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Quicksort
 |  |
 | ------- |
+| [0455-assign-cookies](https://github.com/sanjana012s/Leetcode-solution/tree/master/0455-assign-cookies) |
 | [1122-relative-sort-array](https://github.com/sanjana012s/Leetcode-solution/tree/master/1122-relative-sort-array) |
 ## Memoization
 |  |
