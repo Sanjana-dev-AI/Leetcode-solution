@@ -68,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2223-sum-of-scores-of-built-strings](https://github.com/sanjana012s/Leetcode-solution/tree/master/2223-sum-of-scores-of-built-strings) |
 | [3006-find-beautiful-indices-in-the-given-array-i](https://github.com/sanjana012s/Leetcode-solution/tree/master/3006-find-beautiful-indices-in-the-given-array-i) |
 | [3113-find-the-number-of-subarrays-where-boundary-elements-are-maximum](https://github.com/sanjana012s/Leetcode-solution/tree/master/3113-find-the-number-of-subarrays-where-boundary-elements-are-maximum) |
+| [3934-smallest-unique-subarray](https://github.com/sanjana012s/Leetcode-solution/tree/master/3934-smallest-unique-subarray) |
 ## Array
 |  |
 | ------- |
@@ -163,6 +164,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3876-construct-uniform-parity-array-ii](https://github.com/sanjana012s/Leetcode-solution/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3903-smallest-stable-index-i](https://github.com/sanjana012s/Leetcode-solution/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/sanjana012s/Leetcode-solution/tree/master/3904-smallest-stable-index-ii) |
+| [3934-smallest-unique-subarray](https://github.com/sanjana012s/Leetcode-solution/tree/master/3934-smallest-unique-subarray) |
 | [3969-valid-subarrays-with-matching-sum-digits-i](https://github.com/sanjana012s/Leetcode-solution/tree/master/3969-valid-subarrays-with-matching-sum-digits-i) |
 ## Hash Table
 |  |
@@ -205,6 +207,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3842-toggle-light-bulbs](https://github.com/sanjana012s/Leetcode-solution/tree/master/3842-toggle-light-bulbs) |
 | [3843-first-element-with-unique-frequency](https://github.com/sanjana012s/Leetcode-solution/tree/master/3843-first-element-with-unique-frequency) |
 | [3852-smallest-pair-with-different-frequencies](https://github.com/sanjana012s/Leetcode-solution/tree/master/3852-smallest-pair-with-different-frequencies) |
+| [3934-smallest-unique-subarray](https://github.com/sanjana012s/Leetcode-solution/tree/master/3934-smallest-unique-subarray) |
 | [3945-digit-frequency-score](https://github.com/sanjana012s/Leetcode-solution/tree/master/3945-digit-frequency-score) |
 | [3969-valid-subarrays-with-matching-sum-digits-i](https://github.com/sanjana012s/Leetcode-solution/tree/master/3969-valid-subarrays-with-matching-sum-digits-i) |
 ## Matrix
@@ -573,6 +576,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2223-sum-of-scores-of-built-strings](https://github.com/sanjana012s/Leetcode-solution/tree/master/2223-sum-of-scores-of-built-strings) |
 | [3006-find-beautiful-indices-in-the-given-array-i](https://github.com/sanjana012s/Leetcode-solution/tree/master/3006-find-beautiful-indices-in-the-given-array-i) |
 | [3045-count-prefix-and-suffix-pairs-ii](https://github.com/sanjana012s/Leetcode-solution/tree/master/3045-count-prefix-and-suffix-pairs-ii) |
+| [3934-smallest-unique-subarray](https://github.com/sanjana012s/Leetcode-solution/tree/master/3934-smallest-unique-subarray) |
 ## Brainteaser
 |  |
 | ------- |
@@ -632,6 +636,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2223-sum-of-scores-of-built-strings](https://github.com/sanjana012s/Leetcode-solution/tree/master/2223-sum-of-scores-of-built-strings) |
 | [3006-find-beautiful-indices-in-the-given-array-i](https://github.com/sanjana012s/Leetcode-solution/tree/master/3006-find-beautiful-indices-in-the-given-array-i) |
 | [3045-count-prefix-and-suffix-pairs-ii](https://github.com/sanjana012s/Leetcode-solution/tree/master/3045-count-prefix-and-suffix-pairs-ii) |
+| [3934-smallest-unique-subarray](https://github.com/sanjana012s/Leetcode-solution/tree/master/3934-smallest-unique-subarray) |
 ## String Matching
 |  |
 | ------- |
@@ -684,6 +689,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1044-longest-duplicate-substring](https://github.com/sanjana012s/Leetcode-solution/tree/master/1044-longest-duplicate-substring) |
 | [2223-sum-of-scores-of-built-strings](https://github.com/sanjana012s/Leetcode-solution/tree/master/2223-sum-of-scores-of-built-strings) |
+| [3934-smallest-unique-subarray](https://github.com/sanjana012s/Leetcode-solution/tree/master/3934-smallest-unique-subarray) |
 ## Suffix Automaton
 |  |
 | ------- |
