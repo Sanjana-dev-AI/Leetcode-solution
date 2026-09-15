@@ -96,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0976-largest-perimeter-triangle](https://github.com/sanjana012s/Leetcode-solution/tree/master/0976-largest-perimeter-triangle) |
 | [1005-maximize-sum-of-array-after-k-negations](https://github.com/sanjana012s/Leetcode-solution/tree/master/1005-maximize-sum-of-array-after-k-negations) |
 | [1013-partition-array-into-three-parts-with-equal-sum](https://github.com/sanjana012s/Leetcode-solution/tree/master/1013-partition-array-into-three-parts-with-equal-sum) |
+| [1018-binary-prefix-divisible-by-5](https://github.com/sanjana012s/Leetcode-solution/tree/master/1018-binary-prefix-divisible-by-5) |
 | [1023-camelcase-matching](https://github.com/sanjana012s/Leetcode-solution/tree/master/1023-camelcase-matching) |
 | [1051-height-checker](https://github.com/sanjana012s/Leetcode-solution/tree/master/1051-height-checker) |
 | [1094-car-pooling](https://github.com/sanjana012s/Leetcode-solution/tree/master/1094-car-pooling) |
@@ -463,6 +464,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0090-subsets-ii](https://github.com/sanjana012s/Leetcode-solution/tree/master/0090-subsets-ii) |
 | [0187-repeated-dna-sequences](https://github.com/sanjana012s/Leetcode-solution/tree/master/0187-repeated-dna-sequences) |
+| [1018-binary-prefix-divisible-by-5](https://github.com/sanjana012s/Leetcode-solution/tree/master/1018-binary-prefix-divisible-by-5) |
 | [2206-divide-array-into-equal-pairs](https://github.com/sanjana012s/Leetcode-solution/tree/master/2206-divide-array-into-equal-pairs) |
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/sanjana012s/Leetcode-solution/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
 | [3314-construct-the-minimum-bitwise-array-i](https://github.com/sanjana012s/Leetcode-solution/tree/master/3314-construct-the-minimum-bitwise-array-i) |
