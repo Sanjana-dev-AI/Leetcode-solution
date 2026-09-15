@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0658-find-k-closest-elements](https://github.com/sanjana012s/Leetcode-solution/tree/master/0658-find-k-closest-elements) |
 | [0925-long-pressed-name](https://github.com/sanjana012s/Leetcode-solution/tree/master/0925-long-pressed-name) |
 | [1023-camelcase-matching](https://github.com/sanjana012s/Leetcode-solution/tree/master/1023-camelcase-matching) |
+| [1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence](https://github.com/sanjana012s/Leetcode-solution/tree/master/1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence) |
 | [1768-merge-strings-alternately](https://github.com/sanjana012s/Leetcode-solution/tree/master/1768-merge-strings-alternately) |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/sanjana012s/Leetcode-solution/tree/master/1877-minimize-maximum-pair-sum-in-array) |
 | [1960-maximum-product-of-the-length-of-two-palindromic-substrings](https://github.com/sanjana012s/Leetcode-solution/tree/master/1960-maximum-product-of-the-length-of-two-palindromic-substrings) |
@@ -256,6 +257,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1392-longest-happy-prefix](https://github.com/sanjana012s/Leetcode-solution/tree/master/1392-longest-happy-prefix) |
 | [1397-find-all-good-strings](https://github.com/sanjana012s/Leetcode-solution/tree/master/1397-find-all-good-strings) |
 | [1433-check-if-a-string-can-break-another-string](https://github.com/sanjana012s/Leetcode-solution/tree/master/1433-check-if-a-string-can-break-another-string) |
+| [1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence](https://github.com/sanjana012s/Leetcode-solution/tree/master/1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence) |
 | [1657-determine-if-two-strings-are-close](https://github.com/sanjana012s/Leetcode-solution/tree/master/1657-determine-if-two-strings-are-close) |
 | [1768-merge-strings-alternately](https://github.com/sanjana012s/Leetcode-solution/tree/master/1768-merge-strings-alternately) |
 | [1960-maximum-product-of-the-length-of-two-palindromic-substrings](https://github.com/sanjana012s/Leetcode-solution/tree/master/1960-maximum-product-of-the-length-of-two-palindromic-substrings) |
@@ -638,6 +640,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1023-camelcase-matching](https://github.com/sanjana012s/Leetcode-solution/tree/master/1023-camelcase-matching) |
 | [1392-longest-happy-prefix](https://github.com/sanjana012s/Leetcode-solution/tree/master/1392-longest-happy-prefix) |
 | [1397-find-all-good-strings](https://github.com/sanjana012s/Leetcode-solution/tree/master/1397-find-all-good-strings) |
+| [1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence](https://github.com/sanjana012s/Leetcode-solution/tree/master/1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence) |
 | [2223-sum-of-scores-of-built-strings](https://github.com/sanjana012s/Leetcode-solution/tree/master/2223-sum-of-scores-of-built-strings) |
 | [3006-find-beautiful-indices-in-the-given-array-i](https://github.com/sanjana012s/Leetcode-solution/tree/master/3006-find-beautiful-indices-in-the-given-array-i) |
 | [3045-count-prefix-and-suffix-pairs-ii](https://github.com/sanjana012s/Leetcode-solution/tree/master/3045-count-prefix-and-suffix-pairs-ii) |
