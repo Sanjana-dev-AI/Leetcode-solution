@@ -49,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0658-find-k-closest-elements](https://github.com/sanjana012s/Leetcode-solution/tree/master/0658-find-k-closest-elements) |
 | [0925-long-pressed-name](https://github.com/sanjana012s/Leetcode-solution/tree/master/0925-long-pressed-name) |
 | [1023-camelcase-matching](https://github.com/sanjana012s/Leetcode-solution/tree/master/1023-camelcase-matching) |
+| [1346-check-if-n-and-its-double-exist](https://github.com/sanjana012s/Leetcode-solution/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence](https://github.com/sanjana012s/Leetcode-solution/tree/master/1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence) |
 | [1768-merge-strings-alternately](https://github.com/sanjana012s/Leetcode-solution/tree/master/1768-merge-strings-alternately) |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/sanjana012s/Leetcode-solution/tree/master/1877-minimize-maximum-pair-sum-in-array) |
@@ -68,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0658-find-k-closest-elements](https://github.com/sanjana012s/Leetcode-solution/tree/master/0658-find-k-closest-elements) |
 | [1044-longest-duplicate-substring](https://github.com/sanjana012s/Leetcode-solution/tree/master/1044-longest-duplicate-substring) |
 | [1157-online-majority-element-in-subarray](https://github.com/sanjana012s/Leetcode-solution/tree/master/1157-online-majority-element-in-subarray) |
+| [1346-check-if-n-and-its-double-exist](https://github.com/sanjana012s/Leetcode-solution/tree/master/1346-check-if-n-and-its-double-exist) |
 | [2223-sum-of-scores-of-built-strings](https://github.com/sanjana012s/Leetcode-solution/tree/master/2223-sum-of-scores-of-built-strings) |
 | [3006-find-beautiful-indices-in-the-given-array-i](https://github.com/sanjana012s/Leetcode-solution/tree/master/3006-find-beautiful-indices-in-the-given-array-i) |
 | [3113-find-the-number-of-subarrays-where-boundary-elements-are-maximum](https://github.com/sanjana012s/Leetcode-solution/tree/master/3113-find-the-number-of-subarrays-where-boundary-elements-are-maximum) |
@@ -107,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1122-relative-sort-array](https://github.com/sanjana012s/Leetcode-solution/tree/master/1122-relative-sort-array) |
 | [1140-stone-game-ii](https://github.com/sanjana012s/Leetcode-solution/tree/master/1140-stone-game-ii) |
 | [1157-online-majority-element-in-subarray](https://github.com/sanjana012s/Leetcode-solution/tree/master/1157-online-majority-element-in-subarray) |
+| [1346-check-if-n-and-its-double-exist](https://github.com/sanjana012s/Leetcode-solution/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1465-maximum-area-of-a-piece-of-cake-after-horizontal-and-vertical-cuts](https://github.com/sanjana012s/Leetcode-solution/tree/master/1465-maximum-area-of-a-piece-of-cake-after-horizontal-and-vertical-cuts) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/sanjana012s/Leetcode-solution/tree/master/1588-sum-of-all-odd-length-subarrays) |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/sanjana012s/Leetcode-solution/tree/master/1877-minimize-maximum-pair-sum-in-array) |
@@ -187,6 +190,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0705-design-hashset](https://github.com/sanjana012s/Leetcode-solution/tree/master/0705-design-hashset) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/sanjana012s/Leetcode-solution/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1122-relative-sort-array](https://github.com/sanjana012s/Leetcode-solution/tree/master/1122-relative-sort-array) |
+| [1346-check-if-n-and-its-double-exist](https://github.com/sanjana012s/Leetcode-solution/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1657-determine-if-two-strings-are-close](https://github.com/sanjana012s/Leetcode-solution/tree/master/1657-determine-if-two-strings-are-close) |
 | [2007-find-original-array-from-doubled-array](https://github.com/sanjana012s/Leetcode-solution/tree/master/2007-find-original-array-from-doubled-array) |
 | [2154-keep-multiplying-found-values-by-two](https://github.com/sanjana012s/Leetcode-solution/tree/master/2154-keep-multiplying-found-values-by-two) |
@@ -315,6 +319,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1051-height-checker](https://github.com/sanjana012s/Leetcode-solution/tree/master/1051-height-checker) |
 | [1094-car-pooling](https://github.com/sanjana012s/Leetcode-solution/tree/master/1094-car-pooling) |
 | [1122-relative-sort-array](https://github.com/sanjana012s/Leetcode-solution/tree/master/1122-relative-sort-array) |
+| [1346-check-if-n-and-its-double-exist](https://github.com/sanjana012s/Leetcode-solution/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1433-check-if-a-string-can-break-another-string](https://github.com/sanjana012s/Leetcode-solution/tree/master/1433-check-if-a-string-can-break-another-string) |
 | [1465-maximum-area-of-a-piece-of-cake-after-horizontal-and-vertical-cuts](https://github.com/sanjana012s/Leetcode-solution/tree/master/1465-maximum-area-of-a-piece-of-cake-after-horizontal-and-vertical-cuts) |
 | [1657-determine-if-two-strings-are-close](https://github.com/sanjana012s/Leetcode-solution/tree/master/1657-determine-if-two-strings-are-close) |
