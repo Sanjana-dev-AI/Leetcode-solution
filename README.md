@@ -409,6 +409,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0241-different-ways-to-add-parentheses](https://github.com/sanjana012s/Leetcode-solution/tree/master/0241-different-ways-to-add-parentheses) |
 | [0392-is-subsequence](https://github.com/sanjana012s/Leetcode-solution/tree/master/0392-is-subsequence) |
 | [0486-predict-the-winner](https://github.com/sanjana012s/Leetcode-solution/tree/master/0486-predict-the-winner) |
+| [0894-all-possible-full-binary-trees](https://github.com/sanjana012s/Leetcode-solution/tree/master/0894-all-possible-full-binary-trees) |
 | [0940-distinct-subsequences-ii](https://github.com/sanjana012s/Leetcode-solution/tree/master/0940-distinct-subsequences-ii) |
 | [1025-divisor-game](https://github.com/sanjana012s/Leetcode-solution/tree/master/1025-divisor-game) |
 | [1140-stone-game-ii](https://github.com/sanjana012s/Leetcode-solution/tree/master/1140-stone-game-ii) |
@@ -494,6 +495,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0129-sum-root-to-leaf-numbers](https://github.com/sanjana012s/Leetcode-solution/tree/master/0129-sum-root-to-leaf-numbers) |
 | [0145-binary-tree-postorder-traversal](https://github.com/sanjana012s/Leetcode-solution/tree/master/0145-binary-tree-postorder-traversal) |
 | [0508-most-frequent-subtree-sum](https://github.com/sanjana012s/Leetcode-solution/tree/master/0508-most-frequent-subtree-sum) |
+| [0894-all-possible-full-binary-trees](https://github.com/sanjana012s/Leetcode-solution/tree/master/0894-all-possible-full-binary-trees) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/sanjana012s/Leetcode-solution/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 | [2583-kth-largest-sum-in-a-binary-tree](https://github.com/sanjana012s/Leetcode-solution/tree/master/2583-kth-largest-sum-in-a-binary-tree) |
 | [3249-count-the-number-of-good-nodes](https://github.com/sanjana012s/Leetcode-solution/tree/master/3249-count-the-number-of-good-nodes) |
@@ -560,6 +562,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0241-different-ways-to-add-parentheses](https://github.com/sanjana012s/Leetcode-solution/tree/master/0241-different-ways-to-add-parentheses) |
 | [0486-predict-the-winner](https://github.com/sanjana012s/Leetcode-solution/tree/master/0486-predict-the-winner) |
+| [0894-all-possible-full-binary-trees](https://github.com/sanjana012s/Leetcode-solution/tree/master/0894-all-possible-full-binary-trees) |
 | [3483-unique-3-digit-even-numbers](https://github.com/sanjana012s/Leetcode-solution/tree/master/3483-unique-3-digit-even-numbers) |
 ## Minimax
 |  |
@@ -659,6 +662,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0241-different-ways-to-add-parentheses](https://github.com/sanjana012s/Leetcode-solution/tree/master/0241-different-ways-to-add-parentheses) |
+| [0894-all-possible-full-binary-trees](https://github.com/sanjana012s/Leetcode-solution/tree/master/0894-all-possible-full-binary-trees) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -750,6 +754,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0129-sum-root-to-leaf-numbers](https://github.com/sanjana012s/Leetcode-solution/tree/master/0129-sum-root-to-leaf-numbers) |
 | [0145-binary-tree-postorder-traversal](https://github.com/sanjana012s/Leetcode-solution/tree/master/0145-binary-tree-postorder-traversal) |
 | [0508-most-frequent-subtree-sum](https://github.com/sanjana012s/Leetcode-solution/tree/master/0508-most-frequent-subtree-sum) |
+| [0894-all-possible-full-binary-trees](https://github.com/sanjana012s/Leetcode-solution/tree/master/0894-all-possible-full-binary-trees) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/sanjana012s/Leetcode-solution/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 | [2583-kth-largest-sum-in-a-binary-tree](https://github.com/sanjana012s/Leetcode-solution/tree/master/2583-kth-largest-sum-in-a-binary-tree) |
 ## Geometry
