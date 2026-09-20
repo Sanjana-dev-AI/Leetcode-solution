@@ -454,6 +454,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0086-partition-list](https://github.com/sanjana012s/Leetcode-solution/tree/master/0086-partition-list) |
+| [0237-delete-node-in-a-linked-list](https://github.com/sanjana012s/Leetcode-solution/tree/master/0237-delete-node-in-a-linked-list) |
 | [0705-design-hashset](https://github.com/sanjana012s/Leetcode-solution/tree/master/0705-design-hashset) |
 | [2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points](https://github.com/sanjana012s/Leetcode-solution/tree/master/2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points) |
 ## Monotonic Stack
