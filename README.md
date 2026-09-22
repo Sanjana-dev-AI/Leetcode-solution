@@ -98,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0525-contiguous-array](https://github.com/sanjana012s/Leetcode-solution/tree/master/0525-contiguous-array) |
 | [0658-find-k-closest-elements](https://github.com/sanjana012s/Leetcode-solution/tree/master/0658-find-k-closest-elements) |
 | [0705-design-hashset](https://github.com/sanjana012s/Leetcode-solution/tree/master/0705-design-hashset) |
+| [0706-design-hashmap](https://github.com/sanjana012s/Leetcode-solution/tree/master/0706-design-hashmap) |
 | [0835-image-overlap](https://github.com/sanjana012s/Leetcode-solution/tree/master/0835-image-overlap) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/sanjana012s/Leetcode-solution/tree/master/0974-subarray-sums-divisible-by-k) |
 | [0976-largest-perimeter-triangle](https://github.com/sanjana012s/Leetcode-solution/tree/master/0976-largest-perimeter-triangle) |
@@ -191,6 +192,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0508-most-frequent-subtree-sum](https://github.com/sanjana012s/Leetcode-solution/tree/master/0508-most-frequent-subtree-sum) |
 | [0525-contiguous-array](https://github.com/sanjana012s/Leetcode-solution/tree/master/0525-contiguous-array) |
 | [0705-design-hashset](https://github.com/sanjana012s/Leetcode-solution/tree/master/0705-design-hashset) |
+| [0706-design-hashmap](https://github.com/sanjana012s/Leetcode-solution/tree/master/0706-design-hashmap) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/sanjana012s/Leetcode-solution/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1122-relative-sort-array](https://github.com/sanjana012s/Leetcode-solution/tree/master/1122-relative-sort-array) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/sanjana012s/Leetcode-solution/tree/master/1346-check-if-n-and-its-double-exist) |
@@ -459,6 +461,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0086-partition-list](https://github.com/sanjana012s/Leetcode-solution/tree/master/0086-partition-list) |
 | [0237-delete-node-in-a-linked-list](https://github.com/sanjana012s/Leetcode-solution/tree/master/0237-delete-node-in-a-linked-list) |
 | [0705-design-hashset](https://github.com/sanjana012s/Leetcode-solution/tree/master/0705-design-hashset) |
+| [0706-design-hashmap](https://github.com/sanjana012s/Leetcode-solution/tree/master/0706-design-hashmap) |
 | [2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points](https://github.com/sanjana012s/Leetcode-solution/tree/master/2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points) |
 ## Monotonic Stack
 |  |
@@ -607,6 +610,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0705-design-hashset](https://github.com/sanjana012s/Leetcode-solution/tree/master/0705-design-hashset) |
+| [0706-design-hashmap](https://github.com/sanjana012s/Leetcode-solution/tree/master/0706-design-hashmap) |
 | [1157-online-majority-element-in-subarray](https://github.com/sanjana012s/Leetcode-solution/tree/master/1157-online-majority-element-in-subarray) |
 ## Hash Function
 |  |
@@ -614,6 +618,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0187-repeated-dna-sequences](https://github.com/sanjana012s/Leetcode-solution/tree/master/0187-repeated-dna-sequences) |
 | [0214-shortest-palindrome](https://github.com/sanjana012s/Leetcode-solution/tree/master/0214-shortest-palindrome) |
 | [0705-design-hashset](https://github.com/sanjana012s/Leetcode-solution/tree/master/0705-design-hashset) |
+| [0706-design-hashmap](https://github.com/sanjana012s/Leetcode-solution/tree/master/0706-design-hashmap) |
 | [1044-longest-duplicate-substring](https://github.com/sanjana012s/Leetcode-solution/tree/master/1044-longest-duplicate-substring) |
 | [1392-longest-happy-prefix](https://github.com/sanjana012s/Leetcode-solution/tree/master/1392-longest-happy-prefix) |
 | [1960-maximum-product-of-the-length-of-two-palindromic-substrings](https://github.com/sanjana012s/Leetcode-solution/tree/master/1960-maximum-product-of-the-length-of-two-palindromic-substrings) |
