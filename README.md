@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/sanjana012s/Leetcode-solution/tree/master/0048-rotate-image) |
 | [0202-happy-number](https://github.com/sanjana012s/Leetcode-solution/tree/master/0202-happy-number) |
 | [0241-different-ways-to-add-parentheses](https://github.com/sanjana012s/Leetcode-solution/tree/master/0241-different-ways-to-add-parentheses) |
+| [0415-add-strings](https://github.com/sanjana012s/Leetcode-solution/tree/master/0415-add-strings) |
 | [0486-predict-the-winner](https://github.com/sanjana012s/Leetcode-solution/tree/master/0486-predict-the-winner) |
 | [0633-sum-of-square-numbers](https://github.com/sanjana012s/Leetcode-solution/tree/master/0633-sum-of-square-numbers) |
 | [0836-rectangle-overlap](https://github.com/sanjana012s/Leetcode-solution/tree/master/0836-rectangle-overlap) |
@@ -241,6 +242,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0415-add-strings](https://github.com/sanjana012s/Leetcode-solution/tree/master/0415-add-strings) |
 | [1094-car-pooling](https://github.com/sanjana012s/Leetcode-solution/tree/master/1094-car-pooling) |
 | [2154-keep-multiplying-found-values-by-two](https://github.com/sanjana012s/Leetcode-solution/tree/master/2154-keep-multiplying-found-values-by-two) |
 | [2211-count-collisions-on-a-road](https://github.com/sanjana012s/Leetcode-solution/tree/master/2211-count-collisions-on-a-road) |
@@ -268,6 +270,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0301-remove-invalid-parentheses](https://github.com/sanjana012s/Leetcode-solution/tree/master/0301-remove-invalid-parentheses) |
 | [0392-is-subsequence](https://github.com/sanjana012s/Leetcode-solution/tree/master/0392-is-subsequence) |
 | [0409-longest-palindrome](https://github.com/sanjana012s/Leetcode-solution/tree/master/0409-longest-palindrome) |
+| [0415-add-strings](https://github.com/sanjana012s/Leetcode-solution/tree/master/0415-add-strings) |
 | [0686-repeated-string-match](https://github.com/sanjana012s/Leetcode-solution/tree/master/0686-repeated-string-match) |
 | [0925-long-pressed-name](https://github.com/sanjana012s/Leetcode-solution/tree/master/0925-long-pressed-name) |
 | [0940-distinct-subsequences-ii](https://github.com/sanjana012s/Leetcode-solution/tree/master/0940-distinct-subsequences-ii) |
