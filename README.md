@@ -274,6 +274,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0392-is-subsequence](https://github.com/sanjana012s/Leetcode-solution/tree/master/0392-is-subsequence) |
 | [0409-longest-palindrome](https://github.com/sanjana012s/Leetcode-solution/tree/master/0409-longest-palindrome) |
 | [0415-add-strings](https://github.com/sanjana012s/Leetcode-solution/tree/master/0415-add-strings) |
+| [0678-valid-parenthesis-string](https://github.com/sanjana012s/Leetcode-solution/tree/master/0678-valid-parenthesis-string) |
 | [0686-repeated-string-match](https://github.com/sanjana012s/Leetcode-solution/tree/master/0686-repeated-string-match) |
 | [0925-long-pressed-name](https://github.com/sanjana012s/Leetcode-solution/tree/master/0925-long-pressed-name) |
 | [0940-distinct-subsequences-ii](https://github.com/sanjana012s/Leetcode-solution/tree/master/0940-distinct-subsequences-ii) |
@@ -376,6 +377,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0409-longest-palindrome](https://github.com/sanjana012s/Leetcode-solution/tree/master/0409-longest-palindrome) |
 | [0410-split-array-largest-sum](https://github.com/sanjana012s/Leetcode-solution/tree/master/0410-split-array-largest-sum) |
 | [0455-assign-cookies](https://github.com/sanjana012s/Leetcode-solution/tree/master/0455-assign-cookies) |
+| [0678-valid-parenthesis-string](https://github.com/sanjana012s/Leetcode-solution/tree/master/0678-valid-parenthesis-string) |
 | [0976-largest-perimeter-triangle](https://github.com/sanjana012s/Leetcode-solution/tree/master/0976-largest-perimeter-triangle) |
 | [1005-maximize-sum-of-array-after-k-negations](https://github.com/sanjana012s/Leetcode-solution/tree/master/1005-maximize-sum-of-array-after-k-negations) |
 | [1013-partition-array-into-three-parts-with-equal-sum](https://github.com/sanjana012s/Leetcode-solution/tree/master/1013-partition-array-into-three-parts-with-equal-sum) |
@@ -409,6 +411,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0032-longest-valid-parentheses](https://github.com/sanjana012s/Leetcode-solution/tree/master/0032-longest-valid-parentheses) |
 | [0145-binary-tree-postorder-traversal](https://github.com/sanjana012s/Leetcode-solution/tree/master/0145-binary-tree-postorder-traversal) |
+| [0678-valid-parenthesis-string](https://github.com/sanjana012s/Leetcode-solution/tree/master/0678-valid-parenthesis-string) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/sanjana012s/Leetcode-solution/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [1963-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/sanjana012s/Leetcode-solution/tree/master/1963-minimum-number-of-swaps-to-make-the-string-balanced) |
 | [2104-sum-of-subarray-ranges](https://github.com/sanjana012s/Leetcode-solution/tree/master/2104-sum-of-subarray-ranges) |
@@ -426,6 +429,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0392-is-subsequence](https://github.com/sanjana012s/Leetcode-solution/tree/master/0392-is-subsequence) |
 | [0410-split-array-largest-sum](https://github.com/sanjana012s/Leetcode-solution/tree/master/0410-split-array-largest-sum) |
 | [0486-predict-the-winner](https://github.com/sanjana012s/Leetcode-solution/tree/master/0486-predict-the-winner) |
+| [0678-valid-parenthesis-string](https://github.com/sanjana012s/Leetcode-solution/tree/master/0678-valid-parenthesis-string) |
 | [0894-all-possible-full-binary-trees](https://github.com/sanjana012s/Leetcode-solution/tree/master/0894-all-possible-full-binary-trees) |
 | [0940-distinct-subsequences-ii](https://github.com/sanjana012s/Leetcode-solution/tree/master/0940-distinct-subsequences-ii) |
 | [1025-divisor-game](https://github.com/sanjana012s/Leetcode-solution/tree/master/1025-divisor-game) |
@@ -690,6 +694,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0032-longest-valid-parentheses](https://github.com/sanjana012s/Leetcode-solution/tree/master/0032-longest-valid-parentheses) |
 | [0241-different-ways-to-add-parentheses](https://github.com/sanjana012s/Leetcode-solution/tree/master/0241-different-ways-to-add-parentheses) |
+| [0678-valid-parenthesis-string](https://github.com/sanjana012s/Leetcode-solution/tree/master/0678-valid-parenthesis-string) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/sanjana012s/Leetcode-solution/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 ## Rolling Hash
 |  |
