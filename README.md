@@ -135,6 +135,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2352-equal-row-and-column-pairs](https://github.com/sanjana012s/Leetcode-solution/tree/master/2352-equal-row-and-column-pairs) |
 | [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/sanjana012s/Leetcode-solution/tree/master/2441-largest-positive-integer-that-exists-with-its-negative) |
 | [2679-sum-in-a-matrix](https://github.com/sanjana012s/Leetcode-solution/tree/master/2679-sum-in-a-matrix) |
+| [2778-sum-of-squares-of-special-elements](https://github.com/sanjana012s/Leetcode-solution/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2974-minimum-number-game](https://github.com/sanjana012s/Leetcode-solution/tree/master/2974-minimum-number-game) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/sanjana012s/Leetcode-solution/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3000-maximum-area-of-longest-diagonal-rectangle](https://github.com/sanjana012s/Leetcode-solution/tree/master/3000-maximum-area-of-longest-diagonal-rectangle) |
@@ -460,6 +461,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Enumeration
 |  |
 | ------- |
+| [2778-sum-of-squares-of-special-elements](https://github.com/sanjana012s/Leetcode-solution/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3010-divide-an-array-into-subarrays-with-minimum-cost-i](https://github.com/sanjana012s/Leetcode-solution/tree/master/3010-divide-an-array-into-subarrays-with-minimum-cost-i) |
 | [3200-maximum-height-of-a-triangle](https://github.com/sanjana012s/Leetcode-solution/tree/master/3200-maximum-height-of-a-triangle) |
 | [3483-unique-3-digit-even-numbers](https://github.com/sanjana012s/Leetcode-solution/tree/master/3483-unique-3-digit-even-numbers) |
