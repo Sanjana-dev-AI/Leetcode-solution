@@ -136,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/sanjana012s/Leetcode-solution/tree/master/2441-largest-positive-integer-that-exists-with-its-negative) |
 | [2679-sum-in-a-matrix](https://github.com/sanjana012s/Leetcode-solution/tree/master/2679-sum-in-a-matrix) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/sanjana012s/Leetcode-solution/tree/master/2778-sum-of-squares-of-special-elements) |
+| [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/sanjana012s/Leetcode-solution/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [2974-minimum-number-game](https://github.com/sanjana012s/Leetcode-solution/tree/master/2974-minimum-number-game) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/sanjana012s/Leetcode-solution/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3000-maximum-area-of-longest-diagonal-rectangle](https://github.com/sanjana012s/Leetcode-solution/tree/master/3000-maximum-area-of-longest-diagonal-rectangle) |
@@ -208,6 +209,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2248-intersection-of-multiple-arrays](https://github.com/sanjana012s/Leetcode-solution/tree/master/2248-intersection-of-multiple-arrays) |
 | [2352-equal-row-and-column-pairs](https://github.com/sanjana012s/Leetcode-solution/tree/master/2352-equal-row-and-column-pairs) |
 | [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/sanjana012s/Leetcode-solution/tree/master/2441-largest-positive-integer-that-exists-with-its-negative) |
+| [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/sanjana012s/Leetcode-solution/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/sanjana012s/Leetcode-solution/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/sanjana012s/Leetcode-solution/tree/master/3005-count-elements-with-maximum-frequency) |
 | [3046-split-the-array](https://github.com/sanjana012s/Leetcode-solution/tree/master/3046-split-the-array) |
@@ -396,6 +398,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2007-find-original-array-from-doubled-array](https://github.com/sanjana012s/Leetcode-solution/tree/master/2007-find-original-array-from-doubled-array) |
 | [2160-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/sanjana012s/Leetcode-solution/tree/master/2160-minimum-sum-of-four-digit-number-after-splitting-digits) |
 | [2279-maximum-bags-with-full-capacity-of-rocks](https://github.com/sanjana012s/Leetcode-solution/tree/master/2279-maximum-bags-with-full-capacity-of-rocks) |
+| [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/sanjana012s/Leetcode-solution/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/sanjana012s/Leetcode-solution/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3074-apple-redistribution-into-boxes](https://github.com/sanjana012s/Leetcode-solution/tree/master/3074-apple-redistribution-into-boxes) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/sanjana012s/Leetcode-solution/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
@@ -519,6 +522,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0187-repeated-dna-sequences](https://github.com/sanjana012s/Leetcode-solution/tree/master/0187-repeated-dna-sequences) |
 | [1018-binary-prefix-divisible-by-5](https://github.com/sanjana012s/Leetcode-solution/tree/master/1018-binary-prefix-divisible-by-5) |
 | [2206-divide-array-into-equal-pairs](https://github.com/sanjana012s/Leetcode-solution/tree/master/2206-divide-array-into-equal-pairs) |
+| [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/sanjana012s/Leetcode-solution/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/sanjana012s/Leetcode-solution/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
 | [3314-construct-the-minimum-bitwise-array-i](https://github.com/sanjana012s/Leetcode-solution/tree/master/3314-construct-the-minimum-bitwise-array-i) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/sanjana012s/Leetcode-solution/tree/master/3568-minimum-moves-to-clean-the-classroom) |
