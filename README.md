@@ -138,6 +138,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2679-sum-in-a-matrix](https://github.com/sanjana012s/Leetcode-solution/tree/master/2679-sum-in-a-matrix) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/sanjana012s/Leetcode-solution/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/sanjana012s/Leetcode-solution/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
+| [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/sanjana012s/Leetcode-solution/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
 | [2974-minimum-number-game](https://github.com/sanjana012s/Leetcode-solution/tree/master/2974-minimum-number-game) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/sanjana012s/Leetcode-solution/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3000-maximum-area-of-longest-diagonal-rectangle](https://github.com/sanjana012s/Leetcode-solution/tree/master/3000-maximum-area-of-longest-diagonal-rectangle) |
@@ -211,6 +212,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2352-equal-row-and-column-pairs](https://github.com/sanjana012s/Leetcode-solution/tree/master/2352-equal-row-and-column-pairs) |
 | [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/sanjana012s/Leetcode-solution/tree/master/2441-largest-positive-integer-that-exists-with-its-negative) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/sanjana012s/Leetcode-solution/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
+| [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/sanjana012s/Leetcode-solution/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/sanjana012s/Leetcode-solution/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/sanjana012s/Leetcode-solution/tree/master/3005-count-elements-with-maximum-frequency) |
 | [3046-split-the-array](https://github.com/sanjana012s/Leetcode-solution/tree/master/3046-split-the-array) |
@@ -678,10 +680,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1157-online-majority-element-in-subarray](https://github.com/sanjana012s/Leetcode-solution/tree/master/1157-online-majority-element-in-subarray) |
+| [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/sanjana012s/Leetcode-solution/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
 ## Segment Tree
 |  |
 | ------- |
 | [1157-online-majority-element-in-subarray](https://github.com/sanjana012s/Leetcode-solution/tree/master/1157-online-majority-element-in-subarray) |
+| [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/sanjana012s/Leetcode-solution/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
 ## Sqrt Decomposition
 |  |
 | ------- |
