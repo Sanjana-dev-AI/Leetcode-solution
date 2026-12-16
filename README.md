@@ -71,3 +71,23 @@ When adding a new solution:
 3. Add a `README.md` with the problem statement.
 4. Keep the file and directory names consistent with the problem number and
    slug.
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Array
+|  |
+| ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/Sanjana-dev-AI/Leetcode-solution/tree/master/1992-find-all-groups-of-farmland) |
+## Depth-First Search
+|  |
+| ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/Sanjana-dev-AI/Leetcode-solution/tree/master/1992-find-all-groups-of-farmland) |
+## Breadth-First Search
+|  |
+| ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/Sanjana-dev-AI/Leetcode-solution/tree/master/1992-find-all-groups-of-farmland) |
+## Matrix
+|  |
+| ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/Sanjana-dev-AI/Leetcode-solution/tree/master/1992-find-all-groups-of-farmland) |
+<!---LeetCode Topics End-->
