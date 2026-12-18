@@ -77,6 +77,7 @@ When adding a new solution:
 ## Array
 |  |
 | ------- |
+| [1929-concatenation-of-array](https://github.com/Sanjana-dev-AI/Leetcode-solution/tree/master/1929-concatenation-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/Sanjana-dev-AI/Leetcode-solution/tree/master/1992-find-all-groups-of-farmland) |
 ## Depth-First Search
 |  |
@@ -98,4 +99,8 @@ When adding a new solution:
 |  |
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Sanjana-dev-AI/Leetcode-solution/tree/master/0019-remove-nth-node-from-end-of-list) |
+## Simulation
+|  |
+| ------- |
+| [1929-concatenation-of-array](https://github.com/Sanjana-dev-AI/Leetcode-solution/tree/master/1929-concatenation-of-array) |
 <!---LeetCode Topics End-->
