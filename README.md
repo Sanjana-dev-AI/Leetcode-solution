@@ -77,6 +77,7 @@ When adding a new solution:
 ## Array
 |  |
 | ------- |
+| [0136-single-number](https://github.com/Sanjana-dev-AI/Leetcode-solution/tree/master/0136-single-number) |
 | [1929-concatenation-of-array](https://github.com/Sanjana-dev-AI/Leetcode-solution/tree/master/1929-concatenation-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/Sanjana-dev-AI/Leetcode-solution/tree/master/1992-find-all-groups-of-farmland) |
 ## Depth-First Search
@@ -103,4 +104,8 @@ When adding a new solution:
 |  |
 | ------- |
 | [1929-concatenation-of-array](https://github.com/Sanjana-dev-AI/Leetcode-solution/tree/master/1929-concatenation-of-array) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0136-single-number](https://github.com/Sanjana-dev-AI/Leetcode-solution/tree/master/0136-single-number) |
 <!---LeetCode Topics End-->
