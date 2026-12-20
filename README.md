@@ -77,6 +77,7 @@ When adding a new solution:
 ## Array
 |  |
 | ------- |
+| [0055-jump-game](https://github.com/Sanjana-dev-AI/Leetcode-solution/tree/master/0055-jump-game) |
 | [0136-single-number](https://github.com/Sanjana-dev-AI/Leetcode-solution/tree/master/0136-single-number) |
 | [1929-concatenation-of-array](https://github.com/Sanjana-dev-AI/Leetcode-solution/tree/master/1929-concatenation-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/Sanjana-dev-AI/Leetcode-solution/tree/master/1992-find-all-groups-of-farmland) |
@@ -108,4 +109,12 @@ When adding a new solution:
 |  |
 | ------- |
 | [0136-single-number](https://github.com/Sanjana-dev-AI/Leetcode-solution/tree/master/0136-single-number) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0055-jump-game](https://github.com/Sanjana-dev-AI/Leetcode-solution/tree/master/0055-jump-game) |
+## Greedy
+|  |
+| ------- |
+| [0055-jump-game](https://github.com/Sanjana-dev-AI/Leetcode-solution/tree/master/0055-jump-game) |
 <!---LeetCode Topics End-->
