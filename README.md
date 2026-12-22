@@ -79,6 +79,7 @@ When adding a new solution:
 | ------- |
 | [0055-jump-game](https://github.com/Sanjana-dev-AI/Leetcode-solution/tree/master/0055-jump-game) |
 | [0136-single-number](https://github.com/Sanjana-dev-AI/Leetcode-solution/tree/master/0136-single-number) |
+| [0997-find-the-town-judge](https://github.com/Sanjana-dev-AI/Leetcode-solution/tree/master/0997-find-the-town-judge) |
 | [1929-concatenation-of-array](https://github.com/Sanjana-dev-AI/Leetcode-solution/tree/master/1929-concatenation-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/Sanjana-dev-AI/Leetcode-solution/tree/master/1992-find-all-groups-of-farmland) |
 ## Depth-First Search
@@ -127,4 +128,12 @@ When adding a new solution:
 |  |
 | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Sanjana-dev-AI/Leetcode-solution/tree/master/0104-maximum-depth-of-binary-tree) |
+## Hash Table
+|  |
+| ------- |
+| [0997-find-the-town-judge](https://github.com/Sanjana-dev-AI/Leetcode-solution/tree/master/0997-find-the-town-judge) |
+## Graph Theory
+|  |
+| ------- |
+| [0997-find-the-town-judge](https://github.com/Sanjana-dev-AI/Leetcode-solution/tree/master/0997-find-the-town-judge) |
 <!---LeetCode Topics End-->
