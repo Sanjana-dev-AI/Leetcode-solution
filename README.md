@@ -102,6 +102,7 @@ When adding a new solution:
 |  |
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Sanjana-dev-AI/Leetcode-solution/tree/master/0019-remove-nth-node-from-end-of-list) |
+| [0083-remove-duplicates-from-sorted-list](https://github.com/Sanjana-dev-AI/Leetcode-solution/tree/master/0083-remove-duplicates-from-sorted-list) |
 ## Two Pointers
 |  |
 | ------- |
