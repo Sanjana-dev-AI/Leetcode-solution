@@ -141,4 +141,12 @@ When adding a new solution:
 |  |
 | ------- |
 | [0997-find-the-town-judge](https://github.com/Sanjana-dev-AI/Leetcode-solution/tree/master/0997-find-the-town-judge) |
+## Math
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Sanjana-dev-AI/Leetcode-solution/tree/master/0319-bulb-switcher) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Sanjana-dev-AI/Leetcode-solution/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
