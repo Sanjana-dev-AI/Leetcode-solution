@@ -148,6 +148,7 @@ When adding a new solution:
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/Sanjana-dev-AI/Leetcode-solution/tree/master/0319-bulb-switcher) |
+| [0504-base-7](https://github.com/Sanjana-dev-AI/Leetcode-solution/tree/master/0504-base-7) |
 ## Brainteaser
 |  |
 | ------- |
@@ -156,4 +157,8 @@ When adding a new solution:
 |  |
 | ------- |
 | [3842-toggle-light-bulbs](https://github.com/Sanjana-dev-AI/Leetcode-solution/tree/master/3842-toggle-light-bulbs) |
+## String
+|  |
+| ------- |
+| [0504-base-7](https://github.com/Sanjana-dev-AI/Leetcode-solution/tree/master/0504-base-7) |
 <!---LeetCode Topics End-->
