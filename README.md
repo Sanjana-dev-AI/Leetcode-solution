@@ -138,6 +138,7 @@ When adding a new solution:
 ## Hash Table
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/Sanjana-dev-AI/Leetcode-solution/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0997-find-the-town-judge](https://github.com/Sanjana-dev-AI/Leetcode-solution/tree/master/0997-find-the-town-judge) |
 | [3842-toggle-light-bulbs](https://github.com/Sanjana-dev-AI/Leetcode-solution/tree/master/3842-toggle-light-bulbs) |
 ## Graph Theory
@@ -160,5 +161,10 @@ When adding a new solution:
 ## String
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/Sanjana-dev-AI/Leetcode-solution/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0504-base-7](https://github.com/Sanjana-dev-AI/Leetcode-solution/tree/master/0504-base-7) |
+## Sliding Window
+|  |
+| ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/Sanjana-dev-AI/Leetcode-solution/tree/master/0003-longest-substring-without-repeating-characters) |
 <!---LeetCode Topics End-->
