@@ -121,6 +121,7 @@ When adding a new solution:
 |  |
 | ------- |
 | [0055-jump-game](https://github.com/Sanjana-dev-AI/Leetcode-solution/tree/master/0055-jump-game) |
+| [0070-climbing-stairs](https://github.com/Sanjana-dev-AI/Leetcode-solution/tree/master/0070-climbing-stairs) |
 ## Greedy
 |  |
 | ------- |
@@ -148,6 +149,7 @@ When adding a new solution:
 ## Math
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/Sanjana-dev-AI/Leetcode-solution/tree/master/0070-climbing-stairs) |
 | [0319-bulb-switcher](https://github.com/Sanjana-dev-AI/Leetcode-solution/tree/master/0319-bulb-switcher) |
 | [0504-base-7](https://github.com/Sanjana-dev-AI/Leetcode-solution/tree/master/0504-base-7) |
 ## Brainteaser
@@ -167,4 +169,8 @@ When adding a new solution:
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Sanjana-dev-AI/Leetcode-solution/tree/master/0003-longest-substring-without-repeating-characters) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/Sanjana-dev-AI/Leetcode-solution/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
