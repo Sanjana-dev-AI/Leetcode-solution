@@ -78,6 +78,7 @@ When adding a new solution:
 |  |
 | ------- |
 | [0055-jump-game](https://github.com/Sanjana-dev-AI/Leetcode-solution/tree/master/0055-jump-game) |
+| [0088-merge-sorted-array](https://github.com/Sanjana-dev-AI/Leetcode-solution/tree/master/0088-merge-sorted-array) |
 | [0136-single-number](https://github.com/Sanjana-dev-AI/Leetcode-solution/tree/master/0136-single-number) |
 | [0997-find-the-town-judge](https://github.com/Sanjana-dev-AI/Leetcode-solution/tree/master/0997-find-the-town-judge) |
 | [1929-concatenation-of-array](https://github.com/Sanjana-dev-AI/Leetcode-solution/tree/master/1929-concatenation-of-array) |
@@ -108,6 +109,7 @@ When adding a new solution:
 |  |
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Sanjana-dev-AI/Leetcode-solution/tree/master/0019-remove-nth-node-from-end-of-list) |
+| [0088-merge-sorted-array](https://github.com/Sanjana-dev-AI/Leetcode-solution/tree/master/0088-merge-sorted-array) |
 ## Simulation
 |  |
 | ------- |
@@ -159,6 +161,7 @@ When adding a new solution:
 ## Sorting
 |  |
 | ------- |
+| [0088-merge-sorted-array](https://github.com/Sanjana-dev-AI/Leetcode-solution/tree/master/0088-merge-sorted-array) |
 | [3842-toggle-light-bulbs](https://github.com/Sanjana-dev-AI/Leetcode-solution/tree/master/3842-toggle-light-bulbs) |
 ## String
 |  |
