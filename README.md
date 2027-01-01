@@ -106,11 +106,13 @@ When adding a new solution:
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Sanjana-dev-AI/Leetcode-solution/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/Sanjana-dev-AI/Leetcode-solution/tree/master/0083-remove-duplicates-from-sorted-list) |
+| [0141-linked-list-cycle](https://github.com/Sanjana-dev-AI/Leetcode-solution/tree/master/0141-linked-list-cycle) |
 ## Two Pointers
 |  |
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Sanjana-dev-AI/Leetcode-solution/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0088-merge-sorted-array](https://github.com/Sanjana-dev-AI/Leetcode-solution/tree/master/0088-merge-sorted-array) |
+| [0141-linked-list-cycle](https://github.com/Sanjana-dev-AI/Leetcode-solution/tree/master/0141-linked-list-cycle) |
 ## Simulation
 |  |
 | ------- |
@@ -145,6 +147,7 @@ When adding a new solution:
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Sanjana-dev-AI/Leetcode-solution/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0141-linked-list-cycle](https://github.com/Sanjana-dev-AI/Leetcode-solution/tree/master/0141-linked-list-cycle) |
 | [0997-find-the-town-judge](https://github.com/Sanjana-dev-AI/Leetcode-solution/tree/master/0997-find-the-town-judge) |
 | [3842-toggle-light-bulbs](https://github.com/Sanjana-dev-AI/Leetcode-solution/tree/master/3842-toggle-light-bulbs) |
 ## Graph Theory
@@ -179,4 +182,8 @@ When adding a new solution:
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/Sanjana-dev-AI/Leetcode-solution/tree/master/0070-climbing-stairs) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0141-linked-list-cycle](https://github.com/Sanjana-dev-AI/Leetcode-solution/tree/master/0141-linked-list-cycle) |
 <!---LeetCode Topics End-->
