@@ -149,6 +149,7 @@ When adding a new solution:
 | [0003-longest-substring-without-repeating-characters](https://github.com/Sanjana-dev-AI/Leetcode-solution/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0141-linked-list-cycle](https://github.com/Sanjana-dev-AI/Leetcode-solution/tree/master/0141-linked-list-cycle) |
 | [0997-find-the-town-judge](https://github.com/Sanjana-dev-AI/Leetcode-solution/tree/master/0997-find-the-town-judge) |
+| [1796-second-largest-digit-in-a-string](https://github.com/Sanjana-dev-AI/Leetcode-solution/tree/master/1796-second-largest-digit-in-a-string) |
 | [3842-toggle-light-bulbs](https://github.com/Sanjana-dev-AI/Leetcode-solution/tree/master/3842-toggle-light-bulbs) |
 ## Graph Theory
 |  |
@@ -174,6 +175,7 @@ When adding a new solution:
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Sanjana-dev-AI/Leetcode-solution/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0504-base-7](https://github.com/Sanjana-dev-AI/Leetcode-solution/tree/master/0504-base-7) |
+| [1796-second-largest-digit-in-a-string](https://github.com/Sanjana-dev-AI/Leetcode-solution/tree/master/1796-second-largest-digit-in-a-string) |
 ## Sliding Window
 |  |
 | ------- |
